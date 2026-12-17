@@ -34,3 +34,7 @@ summary: 気仙川河口と広田湾に面し、縄文以来の漁撈文化、�
 ## 未確認・調査課題
 
 - 高田、気仙、広田、小友、米崎、矢作、竹駒、横田の旧町村ごとの歴史を分ける。
+
+## 個別ページ
+
+- [[tamayama-gold-mine]]、[[takata-matsubara]]、[[yonesaki-apple]]、[[takata-no-yume]]、[[chile-tsunami-1960]]

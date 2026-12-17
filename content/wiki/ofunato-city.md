@@ -38,3 +38,7 @@ summary: リアス海岸と大船渡湾を擁し、港・水産業・臨海工�
 ## 未確認・調査課題
 
 - 地区ごとの歴史（盛、大船渡、末崎、赤崎、猪川、立根、日頃市、綾里、越喜来、吉浜）を分けて育てる。
+
+## 個別ページ
+
+- [[sakari-gonen-matsuri]]、[[nagahama-shika-odori]]、[[imaizumiyama-gold-mine]]、[[kamome-no-tamago]]、[[chile-tsunami-1960]]

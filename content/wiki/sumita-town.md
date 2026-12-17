@@ -33,3 +33,7 @@ summary: 町域の約9割を森林が占め、気仙川、産金、製鉄、気�
 ## 未確認・調査課題
 
 - 世田米、上有住、下有住、大股、五葉、種山ヶ原など、地区ごとの歴史と暮らしを分ける。
+
+## 個別ページ
+
+- [[kakinaisawa-shika-odori]]、[[goyo-nenbutsu-kenmai]]、[[nojiri-gold-mine]]、[[kuriki-ironworks]]、[[taneyamagahara]]

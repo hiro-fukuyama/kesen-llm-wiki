@@ -27,3 +27,10 @@ summary: 鹿踊り、剣舞、虎舞、山車、来訪神など、集落ごと�
 
 - 各団体の担い手、練習、衣装、楽器、伝播経路、震災後の継承を聞き書きで記録する。
 - 起源伝承が複数ある場合は、断定せず並記する。
+
+## 個別ページ
+
+- [[sakari-gonen-matsuri]]
+- [[nagahama-shika-odori]]
+- [[kakinaisawa-shika-odori]]
+- [[goyo-nenbutsu-kenmai]]
