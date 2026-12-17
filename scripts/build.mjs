@@ -233,7 +233,7 @@ for (const p of pages) for (const m of (p.data.municipalities||['未分類'])) (
 const byType = {};
 for (const p of pages) (byType[p.data.type||'未分類'] ||= []).push(p);
 const mapBody = `<section><h1>気仙LLM-WIKI マップ</h1>
-<p>登録ページ${pages.length}件と原資料${sources.length}件を俯瞰する模式図です。位置はおおよその目安で、点をクリックするとページへ移動します。</p>
+<p>登録ページ${pages.length}件と原資料${sources.length}件を俯瞰する模式図です。位置はおおよその目安で、点をクリックするとページへ移動します。Googleマイマップ版は<a href="https://www.google.com/maps/d/u/0/viewer?mid=1P6KZqAKlhTRm4zcdmEUybXZrxVJDz_0" target="_blank" rel="noopener noreferrer">こちら</a>です。</p>
 <p><span style="color:#1565c0">●</span> 大船渡市　<span style="color:#2e7d32">●</span> 住田町　<span style="color:#b26a00">●</span> 陸前高田市　<span style="color:#6a4c93">●</span> 複数市町・全域</p>
 <svg viewBox="0 0 1000 620" style="width:100%;height:auto;background:linear-gradient(90deg,#eef6ee 0 62%,#e3f2fd 62% 100%);border:1px solid #ccc;border-radius:12px" role="img" aria-label="気仙地域の模式地図">
 <text x="880" y="320" font-size="20" fill="#1565c0">太平洋</text>
