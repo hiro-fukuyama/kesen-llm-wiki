@@ -5,7 +5,7 @@ type: event
 status: draft
 municipalities: [大船渡市]
 tags: [林野火災, 森林復旧, 防災]
-sources: [ofunato-forest-fire-2026]
+sources: [ofunato-forest-fire-2026, tohkaishimpo-20261217-fire-brigade-company]
 updated: 2026-12-17
 summary: 2025年2月から4月にかけて大船渡市で発生した大規模林野火災と森林復旧の記録。
 ---
