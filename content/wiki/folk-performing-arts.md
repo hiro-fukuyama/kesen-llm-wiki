@@ -34,3 +34,6 @@ summary: 鹿踊り、剣舞、虎舞、山車、来訪神など、集落ごと�
 - [[nagahama-shika-odori]]
 - [[kakinaisawa-shika-odori]]
 - [[goyo-nenbutsu-kenmai]]
+
+
+関連: [[hikoroichi-folk-arts]]（日頃市地区は集落ごとに芸能が違う）
