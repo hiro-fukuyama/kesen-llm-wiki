@@ -224,8 +224,15 @@ const muniColor = (p) => (p.data.municipalities||[]).includes('住田町') && (p
   : (p.data.municipalities||[]).includes('陸前高田市') && (p.data.municipalities||[]).length===1 ? '#b26a00'
   : (p.data.municipalities||[]).includes('大船渡市') && (p.data.municipalities||[]).length===1 ? '#1565c0' : '#6a4c93';
 const proj = ([lat,lon]) => [((lon-141.35)/(141.90-141.35)*920+40).toFixed(1), ((39.30-lat)/(39.30-38.92)*560+30).toFixed(1)];
-const mapPoints = pages.filter(p=>coords[p.data.slug]).map(p=>{
-  const [x,y]=proj(coords[p.data.slug]);
+const centers = {'大船渡市':[39.08,141.71],'住田町':[39.14,141.57],'陸前高田市':[39.01,141.63]};
+const coordOf = (p, i) => {
+  if (p.data.lat && p.data.lng) return [Number(p.data.lat), Number(p.data.lng)];
+  if (coords[p.data.slug]) return coords[p.data.slug];
+  const c = centers[(p.data.municipalities||[])[0]] || [39.08,141.62];
+  return [c[0] + ((i % 5) - 2) * 0.008, c[1] + ((Math.floor(i / 5) % 5) - 2) * 0.01];
+};
+const mapPoints = pages.map((p,i)=>{
+  const [x,y]=proj(coordOf(p,i));
   return `<a href="wiki/${p.data.slug}.html"><circle cx="${x}" cy="${y}" r="7" fill="${muniColor(p)}" stroke="#fff" stroke-width="2"><title>${escapeHtml(p.data.title)}</title></circle><text x="${Number(x)+10}" y="${Number(y)+4}" font-size="12" fill="#222">${escapeHtml(p.data.title)}</text></a>`;
 }).join('');
 const byMuni = {};
@@ -233,7 +240,7 @@ for (const p of pages) for (const m of (p.data.municipalities||['未分類'])) (
 const byType = {};
 for (const p of pages) (byType[p.data.type||'未分類'] ||= []).push(p);
 const mapBody = `<section><h1>気仙LLM-WIKI マップ</h1>
-<p>登録ページ${pages.length}件と原資料${sources.length}件を俯瞰する模式図です。位置はおおよその目安で、点をクリックするとページへ移動します。Googleマイマップ版は<a href="https://www.google.com/maps/d/u/0/viewer?mid=1P6KZqAKlhTRm4zcdmEUybXZrxVJDz_0" target="_blank" rel="noopener noreferrer">こちら</a>です。</p>
+<p>登録ページ${pages.length}件と原資料${sources.length}件を俯瞰する模式図です。位置はおおよその目安で、点をクリックするとページへ移動します。KML（Googleマイマップ取込用）は<a href="kesen-llm-wiki-map.kml">こちら</a>、Googleマイマップ版は<a href="https://www.google.com/maps/d/u/0/viewer?mid=1P6KZqAKlhTRm4zcdmEUybXZrxVJDz_0" target="_blank" rel="noopener noreferrer">こちら</a>です。</p>
 <p><span style="color:#1565c0">●</span> 大船渡市　<span style="color:#2e7d32">●</span> 住田町　<span style="color:#b26a00">●</span> 陸前高田市　<span style="color:#6a4c93">●</span> 複数市町・全域</p>
 <svg viewBox="0 0 1000 620" style="width:100%;height:auto;background:linear-gradient(90deg,#eef6ee 0 62%,#e3f2fd 62% 100%);border:1px solid #ccc;border-radius:12px" role="img" aria-label="気仙地域の模式地図">
 <text x="880" y="320" font-size="20" fill="#1565c0">太平洋</text>
@@ -247,6 +254,15 @@ ${Object.entries(byMuni).map(([m,ps])=>`<div class="panel"><h3>${escapeHtml(m)}�
 ${Object.entries(byType).map(([t,ps])=>`<div class="panel"><h3>${escapeHtml(t)}（${ps.length}件）</h3><p>${ps.map(p=>`<a href="wiki/${p.data.slug}.html">${escapeHtml(p.data.title)}</a>`).join(' ／ ')}</p></div>`).join('')}
 </section>`;
 fs.writeFileSync(path.join(dist, 'map.html'), layout({ title: 'マップ', body: mapBody }));
+const kmlLayers = {'大船渡市':[],'住田町':[],'陸前高田市':[],'全域・複数市町':[]};
+pages.forEach((p,i)=>{
+  const [lat,lon]=coordOf(p,i);
+  const munis=p.data.municipalities||[];
+  const layer = munis.length===1 && kmlLayers[munis[0]] ? munis[0] : '全域・複数市町';
+  kmlLayers[layer].push(`<Placemark><name>${escapeHtml(p.data.title)}</name><description>${escapeHtml(p.data.summary||'')}\nhttps://hiro-fukuyama.github.io/kesen-llm-wiki/wiki/${p.data.slug}.html</description><Point><coordinates>${lon},${lat},0</coordinates></Point></Placemark>`);
+});
+const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>気仙LLM-WIKI マップ</name>${Object.entries(kmlLayers).map(([n,items])=>`<Folder><name>${n}</name>${items.join('')}</Folder>`).join('')}</Document></kml>`;
+fs.writeFileSync(path.join(dist, 'kesen-llm-wiki-map.kml'), kml);
 
 const sourcesBody = `<section><h1>原資料</h1><p>Wikiの主張を検証するための入口です。資料そのものの転載ではなく、書誌情報と要約を記録します。</p>
 <div class="grid">${sources.map((s) => `<a class="card" href="sources/${s.data.slug}.html"><span class="card-type">${escapeHtml(s.data.source_type || '')}</span><h3>${escapeHtml(s.data.title)}</h3><p>${escapeHtml(s.data.publisher || '')}</p><small>確認日 ${escapeHtml(s.data.accessed || '未記録')}</small></a>`).join('')}</div></section>`;
