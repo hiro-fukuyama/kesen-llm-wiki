@@ -5,7 +5,7 @@ type: place
 status: draft
 municipalities: [住田町]
 tags: [博物館, 気仙大工, 産金]
-sources: [sumita-museum-exhibits, tohkaishimpo-20261217-sumita-museum-reopen]
+sources: [sumita-museum-exhibits, tohkaishimpo-20261217-sumita-museum-reopen, sumita-museum-official]
 updated: 2026-12-17
 summary: 旧上有住小学校校舎を再利用し、産金・産業・信仰・芸能などを展示する資料館。
 ---
@@ -29,4 +29,5 @@ summary: 旧上有住小学校校舎を再利用し、産金・産業・信仰�
 
 ## 未確認・調査課題
 
-- リニューアル後の展示構成、収蔵資料の目録、通常の開館日・入館料を確認する。
+- リニューアル後の展示構成の変更点、収蔵資料の総点数と目録は公式ページに掲載がない。
+- 日曜休館がリニューアル後も続くか、事前申込の方法を再確認する。

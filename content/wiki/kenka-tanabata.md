@@ -5,7 +5,7 @@ type: event
 status: draft
 municipalities: [陸前高田市]
 tags: [祭り, 山車, 文化財]
-sources: [rikuzentakata-cultural-properties]
+sources: [rikuzentakata-cultural-properties, kenka-tanabata-city]
 updated: 2026-12-17
 summary: 陸前高田市気仙町今泉で8月7日に行われ、山車同士をぶつけ合う夏祭り。
 ---
@@ -27,4 +27,5 @@ summary: 陸前高田市気仙町今泉で8月7日に行われ、山車同士を
 
 ## 未確認・調査課題
 
-- うごく七夕との関係、山車の制作、囃子、震災後の復旧を記録する。
+- 「900年以上の歴史」を裏付ける一次史料と、うごく七夕との歴史的関係。
+- 山車制作費、材料の調達先、祭組ごとの担い手数は聞き書きで記録する。

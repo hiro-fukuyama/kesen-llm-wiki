@@ -5,7 +5,7 @@ type: event
 status: draft
 municipalities: [大船渡市, 住田町, 陸前高田市]
 tags: [震災, 復興, 防災]
-sources: [ofunato-sustainable-plan, rikuzentakata-sdgs-plan, sumita-forest-plan]
+sources: [ofunato-sustainable-plan, rikuzentakata-sdgs-plan, sumita-forest-plan, iwate-reconstruction-2026]
 updated: 2026-12-17
 summary: 2011年の震災が気仙の都市、産業、文化、暮らしに与えた影響と、その後の復興を横断して記録するページ。
 ---
@@ -28,4 +28,5 @@ summary: 2011年の震災が気仙の都市、産業、文化、暮らしに与�
 
 ## 未確認・調査課題
 
-- 復興事業の完了と未完了、人口・産業・文化継承への長期的影響を、市町横断で整理する。
+- 気仙2市1町だけを対象にした産業回復率、事業所再開率、文化団体存続率の最新公式統計。
+- 人口減少のうち震災要因と震災前からの少子高齢化を分離した公式推計。

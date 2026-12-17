@@ -5,7 +5,7 @@ type: concept
 status: draft
 municipalities: [大船渡市, 住田町, 陸前高田市]
 tags: [歴史, 金山, 平泉]
-sources: [experience-kesen-gold, sumita-museum-exhibits]
+sources: [experience-kesen-gold, sumita-museum-exhibits, japan-heritage-gold, ofunato-imaizumiyama-gold, sumita-gold-heritage]
 updated: 2026-12-17
 summary: 平安時代の砂金から近世・近代の金山まで、気仙の山と川が黄金文化と結びついた歴史。
 ---
@@ -29,5 +29,6 @@ summary: 平安時代の砂金から近世・近代の金山まで、気仙の�
 
 ## 未確認・調査課題
 
-- 玉山金山、今出山金山、野尻金山、小府金金山などを個別ページ化する。
-- 「日本初の産金」など順位表現は、根拠と異説を確認してから扱う。
+- 小府金金山の正確な所在地、遺構、指定状況、稼行年代。
+- 玉山金山の天平期発見と東大寺大仏・金色堂への供給を裏付ける同時代史料。
+- 「気仙五金山」の構成と、気仙川砂金「奈良時代から」の根拠史料。

@@ -5,7 +5,7 @@ type: event
 status: draft
 municipalities: [大船渡市]
 tags: [来訪神, 小正月, 文化財]
-sources: [ofunato-nature-culture]
+sources: [ofunato-nature-culture, suneka-bunka]
 updated: 2026-12-17
 summary: 大船渡市三陸町吉浜で1月15日夜に行われる来訪神行事。
 ---
@@ -24,5 +24,5 @@ summary: 大船渡市三陸町吉浜で1月15日夜に行われる来訪神行�
 
 ## 未確認・調査課題
 
-- 行事そのものと、観光・体験向けプログラムを分けて記録する。
-- 保存会、衣装・仮面づくり、震災後の継承を聞き取る。
+- 観光プログラムの収益の地域還元、撮影・SNS投稿のルール、住民負担の評価。
+- 保存会、衣装・仮面づくり、震災後の継承は聞き書きで記録する。

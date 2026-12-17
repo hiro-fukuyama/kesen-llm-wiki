@@ -5,7 +5,7 @@ type: event
 status: draft
 municipalities: [住田町]
 tags: [祭り, 文化財, 世田米]
-sources: [sumita-cultural-properties, experience-kesen-folk-arts]
+sources: [sumita-cultural-properties, experience-kesen-folk-arts, shimoza-cultural-property, experience-kesen-shimoza]
 updated: 2026-12-17
 summary: 住田町世田米・下在地区に伝わる町指定無形民俗文化財。
 ---
@@ -27,4 +27,5 @@ summary: 住田町世田米・下在地区に伝わる町指定無形民俗文�
 
 ## 未確認・調査課題
 
-- 天照御祖神社式年大祭、奴振り、室根神社との関係を資料で確認する。
+- 伝承を裏付ける一次史料、保存会の正式名称、町指定の年月日は未確認。
+- 奴振りの有無、道具、行列構成、衣装、囃子は聞き書きと現地記録が必要。

@@ -5,7 +5,7 @@ type: place
 status: draft
 municipalities: [大船渡市]
 tags: [港, 工業, 津波]
-sources: [ofunato-station-area]
+sources: [ofunato-station-area, vizcaino-relation]
 updated: 2026-12-17
 summary: 仙台藩の港から重要港湾へ発展し、大船渡の都市形成を支えた港。
 ---
@@ -27,4 +27,4 @@ summary: 仙台藩の港から重要港湾へ発展し、大船渡の都市形�
 
 ## 未確認・調査課題
 
-- 1611年のビスカイノによる「サン・アンドレス」命名は、一次史料を確認するまで市資料の記述として扱う。
+- サン・アンドレスという名称が盛の港から大船渡湾全体の呼称へ広がった経緯。

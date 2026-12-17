@@ -5,7 +5,7 @@ type: concept
 status: draft
 municipalities: [陸前高田市]
 tags: [漁業, 文化財, 博物館]
-sources: [rikuzentakata-cultural-properties]
+sources: [rikuzentakata-cultural-properties, rikuzentakata-fishing-tools-bunka]
 updated: 2026-12-17
 summary: 広田湾周辺の漁撈文化を体系的に示す資料群。震災後の修復・保存も重要な論点。
 ---
@@ -23,4 +23,4 @@ summary: 広田湾周辺の漁撈文化を体系的に示す資料群。震災�
 
 ## 未確認・調査課題
 
-- 当初の登録点数から現在の点数へ至る経緯、修復の方法、公開状況を年表化する。
+- 現在の常設展示点数と修復完了点数。

@@ -5,7 +5,7 @@ type: place
 status: draft
 municipalities: [住田町, 陸前高田市]
 tags: [川, 森・川・海, 流域]
-sources: [iwate-kesen-river]
+sources: [iwate-kesen-river, kesen-river-plan, sumita-gold-heritage]
 updated: 2026-12-17
 summary: 住田町から陸前高田市を流れ広田湾へ注ぎ、森・川・海を結ぶ気仙の背骨。
 ---
@@ -29,4 +29,6 @@ summary: 住田町から陸前高田市を流れ広田湾へ注ぎ、森・川�
 
 ## 未確認・調査課題
 
-- 支川、橋、堰、漁業、治水、川砂金、街道との関係を流域地図として整理する。
+- 一部支川の合流点の字名・左右岸、旧称の適用区間は河川台帳図・地形図で確認する。
+- 渡し場・渡船の名称と場所、街道の正確な渡河地点は町史等で確認する。
+- アユ等の放流量・漁獲量推移と、さけふ化場の運営主体。

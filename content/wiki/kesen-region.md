@@ -5,7 +5,7 @@ type: region
 status: reviewed
 municipalities: [大船渡市, 住田町, 陸前高田市]
 tags: [地域, 歴史, 文化]
-sources: [iwate-kesen-industry-plan]
+sources: [iwate-kesen-industry-plan, kesen-name-history, kesengo-yamaura]
 updated: 2026-12-17
 summary: 大船渡市・住田町・陸前高田市の2市1町からなる、森・川・海と人の営みが重なる地域。
 ---
@@ -34,5 +34,6 @@ summary: 大船渡市・住田町・陸前高田市の2市1町からなる、森
 
 ## 未確認・調査課題
 
-- 「気仙」という地名の語源と、古代・中世における範囲の変遷を一次資料で確認する。
-- 気仙語、気仙大工、気仙杉、気仙川など、「気仙」を冠する語の成立時期を整理する。
+- 「気仙」語源の定説と、古代郡域の具体的な境界。
+- 鎌倉期に気仙を実効支配した勢力（葛西氏・閉伊氏の異説）。
+- 「気仙杉」という呼称の初出。

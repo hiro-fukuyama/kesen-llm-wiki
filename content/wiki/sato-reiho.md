@@ -5,7 +5,7 @@ type: person
 status: draft
 municipalities: [住田町]
 tags: [歌人, 上有住]
-sources: [sumita-museum-exhibits]
+sources: [sumita-museum-exhibits, sato-reiho-research, sumita-museum-official]
 updated: 2026-12-17
 summary: 住田町上有住出身の歌人。暮らし、愛郷、ロマンを詠んだ。
 ---
@@ -23,4 +23,6 @@ summary: 住田町上有住出身の歌人。暮らし、愛郷、ロマンを�
 
 ## 未確認・調査課題
 
-- 歌集の書誌情報、作品の引用可否、歌碑の所在地と建立経緯を確認する。
+- 各歌集の出版年・出版社・頁数・所蔵機関はWeb上の書誌データベースで確認できていない。
+- 歌碑の建立年と移設年、碑文の正確な表記は現地確認が必要。
+- 作品の引用可否は権利者確認を別途行う。
