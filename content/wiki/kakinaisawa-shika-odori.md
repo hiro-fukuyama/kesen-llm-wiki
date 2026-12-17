@@ -7,6 +7,9 @@ municipalities: [住田町]
 tags: [芸能, 鹿踊り, 文化財]
 sources: [sumita-cultural-2025, experience-kesen-folk-arts]
 updated: 2026-12-17
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Deer_dance_of_Tono_Town%2C_Iwate%2C_Japan.jpg/960px-Deer_dance_of_Tono_Town%2C_Iwate%2C_Japan.jpg
+image_caption: 鹿踊り（写真は奥州市の行山流都鳥鹿踊、2012年。柿内沢鹿踊の写真ではない）
+image_credit: Yoshi Canopus / Wikimedia Commons / CC BY-SA 3.0
 summary: 住田町世田米柿内沢の行山流山口派鹿踊り。2025年に町指定文化財となった。
 ---
 

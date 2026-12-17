@@ -7,6 +7,9 @@ municipalities: [大船渡市]
 tags: [祭り, 文化財, 盛町]
 sources: [ofunato-sakari-gonen, experience-kesen-folk-arts]
 updated: 2026-12-17
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Amaterasumioya-jinjya%2COfunato.jpg/960px-Amaterasumioya-jinjya%2COfunato.jpg
+image_caption: 五年祭の斎行元・天照御祖神社（盛町、2017年）
+image_credit: Ty19080914 / Wikimedia Commons / CC BY-SA 4.0
 summary: 天照御祖神社の式年大祭。五年祭と呼ばれるが実質4年周期で、神輿渡御に山車、曲録、権現舞が従う。
 ---
 

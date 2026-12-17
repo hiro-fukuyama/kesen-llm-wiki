@@ -7,6 +7,9 @@ municipalities: [大船渡市, 住田町, 陸前高田市]
 tags: [震災, 復興, 防災]
 sources: [ofunato-sustainable-plan, rikuzentakata-sdgs-plan, sumita-forest-plan, iwate-reconstruction-2026]
 updated: 2026-12-17
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Rikuzentakata_City%2C_Giant_conveyor_belt_system.jpg/960px-Rikuzentakata_City%2C_Giant_conveyor_belt_system.jpg
+image_caption: 陸前高田市の復興かさ上げ工事の巨大ベルトコンベア（2014年）
+image_credit: Yoshio Kohara / Wikimedia Commons / CC BY 3.0
 summary: 2011年の震災が気仙の都市、産業、文化、暮らしに与えた影響と、その後の復興を横断して記録するページ。
 ---
 
