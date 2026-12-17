@@ -1,0 +1,1 @@
+{"engines":{"node":">=20"},"name":"kesen-llm-wiki","private":true,"scripts":{"build":"node scripts/build.mjs","lint":"node scripts/lint.mjs","new:page":"node scripts/new-page.mjs","new:source":"node scripts/new-source.mjs","preview":"node scripts/preview.mjs"},"type":"module","version":"0.1.0"}

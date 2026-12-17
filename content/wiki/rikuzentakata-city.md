@@ -1,0 +1,36 @@
+---
+title: 陸前高田市
+slug: rikuzentakata-city
+type: place
+status: draft
+municipalities: [陸前高田市]
+tags: [地理, 復興, 広田湾]
+sources: [rikuzentakata-sdgs-plan, rikuzentakata-river-plan]
+updated: 2026-12-17
+summary: 気仙川河口と広田湾に面し、縄文以来の漁撈文化、今泉の政治経済、震災復興が重なるまち。
+---
+
+# 陸前高田市
+
+## 概要
+
+陸前高田市は岩手県東南端に位置し、総面積231.94平方キロメートル、約7割を森林が占める。[[kesen-river]] の河口部には平野、古川沼、広田湾が形成されている。
+
+## 歴史の節目
+
+- 中沢浜貝塚に代表される縄文時代の漁撈文化がある。
+- 藩政時代には今泉に大肝入会所や代官所が置かれ、気仙地方の政治経済の中心として栄えた。
+- 現在の市は1955年に3町5村の合併で形成された。
+- 2011年の東日本大震災で中心部が大きな被害を受け、中心市街地と祈念公園の整備が進められてきた。
+
+## 関連項目
+
+- [[kesen-river]]
+- [[kenka-tanabata]]
+- [[nemisaki-ladder-tiger-dance]]
+- [[rikuzentakata-fishing-tools]]
+- [[great-east-japan-earthquake-kesen]]
+
+## 未確認・調査課題
+
+- 高田、気仙、広田、小友、米崎、矢作、竹駒、横田の旧町村ごとの歴史を分ける。

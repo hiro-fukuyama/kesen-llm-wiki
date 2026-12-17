@@ -1,0 +1,40 @@
+---
+title: 大船渡市
+slug: ofunato-city
+type: place
+status: draft
+municipalities: [大船渡市]
+tags: [地理, 港, 水産業]
+sources: [ofunato-sustainable-plan, ofunato-station-area]
+updated: 2026-12-17
+summary: リアス海岸と大船渡湾を擁し、港・水産業・臨海工業が発展した気仙の中心都市。
+---
+
+# 大船渡市
+
+## 概要
+
+大船渡市は岩手県南東部に位置し、太平洋に面する。市資料では面積322.51平方キロメートル、海岸線159キロメートルとされ、大船渡湾をはじめ複数の湾を有する。
+
+## 歴史の節目
+
+- 1879年に盛町へ気仙郡役所が置かれ、行政・経済・文化の中心地としての役割を担った。
+- 1952年に2町5村が合併して市制を施行し、2001年に三陸町と合併した。
+- [[ofunato-port]] は江戸時代から仙台藩の港として機能し、近代以降は重要港湾として臨海工業と結びついた。
+
+## 現在の論点
+
+- [[great-east-japan-earthquake-kesen]] からの復興後のまちづくり
+- [[ofunato-forest-fire-2025]] からの森林復旧
+- 水産業、港湾、観光、人口減少への対応
+
+## 関連項目
+
+- [[kesen-region]]
+- [[ofunato-port]]
+- [[yoshihama-suneka]]
+- [[ofunato-forest-fire-2025]]
+
+## 未確認・調査課題
+
+- 地区ごとの歴史（盛、大船渡、末崎、赤崎、猪川、立根、日頃市、綾里、越喜来、吉浜）を分けて育てる。
