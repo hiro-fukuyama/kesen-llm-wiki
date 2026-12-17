@@ -9,7 +9,7 @@ sources: [takata-matsubara-official]
 updated: 2026-12-17
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Miracle_pine_tree._April_2015.JPG/960px-Miracle_pine_tree._April_2015.JPG
 image_caption: 奇跡の一本松（2015年）
-image_credit: Sakaori / Wikimedia Commons / CC BY
+image_credit: Sakaori / Wikimedia Commons / CC BY 3.0
 summary: 国指定名勝の松原と、震災後に保存された一本松。植樹と砂浜再生が続く。
 ---
 

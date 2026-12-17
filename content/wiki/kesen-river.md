@@ -9,7 +9,7 @@ sources: [iwate-kesen-river, kesen-river-plan, sumita-gold-heritage]
 updated: 2026-12-17
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Sumita_Matsubi_Bridge_pile.jpg/960px-Sumita_Matsubi_Bridge_pile.jpg
 image_caption: 気仙川に架かる松日橋（住田町、2023年）
-image_credit: Markmark28 / Wikimedia Commons
+image_credit: Markmark28 / Wikimedia Commons / CC BY-SA 4.0
 summary: 住田町から陸前高田市を流れ広田湾へ注ぎ、森・川・海を結ぶ気仙の背骨。
 ---
 
