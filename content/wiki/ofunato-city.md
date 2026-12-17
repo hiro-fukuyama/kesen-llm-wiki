@@ -7,6 +7,9 @@ municipalities: [大船渡市]
 tags: [地理, 港, 水産業]
 sources: [ofunato-sustainable-plan, ofunato-station-area]
 updated: 2026-12-17
+image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Goisi10.jpg/960px-Goisi10.jpg
+image_caption: 碁石海岸・穴通磯
+image_credit: Junpei Satoh / Wikimedia Commons / CC BY-SA 3.0
 summary: リアス海岸と大船渡湾を擁し、港・水産業・臨海工業が発展した気仙の中心都市。
 ---
 

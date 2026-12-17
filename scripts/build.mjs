@@ -25,6 +25,7 @@ function inline(text) {
     const cls = target ? 'wiki-link' : 'wiki-link missing';
     return `<a class="${cls}" href="../wiki/${slug}.html">${escapeHtml(textLabel)}</a>`;
   });
+  html = html.replace(/!\[([^\]]*)\]\((https?:[^)\s]+)\)/g, '<figure><img src="$2" alt="$1" loading="lazy" style="max-width:100%;border-radius:8px"><figcaption>$1</figcaption></figure>');
   html = html.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
   html = html.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
   html = html.replace(/`([^`]+)`/g, '<code>$1</code>');
@@ -130,6 +131,7 @@ for (const page of pages) {
   ${badges(page.data)}
   <h1>${escapeHtml(page.data.title)}</h1>
   <p class="summary">${escapeHtml(page.data.summary || '')}</p>
+  ${page.data.image ? `<figure><img src="${escapeHtml(page.data.image)}" alt="${escapeHtml(page.data.image_caption || page.data.title)}" style="max-width:100%;border-radius:12px"><figcaption>${escapeHtml(page.data.image_caption || '')}${page.data.image_credit ? `（${escapeHtml(page.data.image_credit)}）` : ''}</figcaption></figure>` : ''}
   <p class="meta">最終更新: ${escapeHtml(page.data.updated || '未記録')}${page.data.review_by ? ` ／ 再確認日: ${escapeHtml(page.data.review_by)}` : ''}</p>
   ${markdown(page.body.replace(/^#\s+.+\n?/, ''))}
   <section class="panel"><h2>出典</h2>${sourceList(page)}</section>
