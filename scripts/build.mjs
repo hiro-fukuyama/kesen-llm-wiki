@@ -85,6 +85,7 @@ function layout({ title, description, body, depth = 0 }) {
   <nav>
     <a href="${prefix}index.html#pages">ページ</a>
     <a href="${prefix}topics.html">現在の話題</a>
+    <a href="${prefix}map.html">マップ</a>
     <a href="${prefix}graph.html">つながり</a>
     <a href="${prefix}sources.html">原資料</a>
     <a href="${prefix}about.html">編集方針</a>
@@ -203,6 +204,49 @@ ${pages.map((p) => {
   return `<div class="panel"><h2><a href="wiki/${p.data.slug}.html">${escapeHtml(p.data.title)}</a></h2><p>${out.length ? out.map((l) => pageBySlug.has(l.slug) ? `<a href="wiki/${l.slug}.html">${escapeHtml(pageBySlug.get(l.slug).data.title)}</a>` : `<span class="missing">${escapeHtml(l.label)}（未作成）</span>`).join(' → ') : 'リンク先はまだありません。'}</p></div>`;
 }).join('')}</section>`;
 fs.writeFileSync(path.join(dist, 'graph.html'), layout({ title: 'ページのつながり', body: graphBody }));
+
+
+// Overview map: schematic geographic placement (approximate coordinates)
+const coords = {
+  'kesen-region':[39.08,141.62],'ofunato-city':[39.08,141.71],'sumita-town':[39.14,141.57],'rikuzentakata-city':[39.01,141.63],
+  'kesen-river':[39.07,141.60],'kesen-gold':[39.10,141.64],'kesen-carpenters':[39.03,141.61],'folk-performing-arts':[39.08,141.66],
+  'yoshihama-suneka':[39.13,141.82],'shimoza-daimyo-gyoretsu':[39.18,141.55],'kenka-tanabata':[39.01,141.65],
+  'nemisaki-ladder-tiger-dance':[38.99,141.70],'sumita-museum':[39.14,141.56],'sato-reiho':[39.15,141.58],
+  'rikuzentakata-fishing-tools':[39.00,141.62],'ofunato-port':[39.07,141.72],'great-east-japan-earthquake-kesen':[39.04,141.68],
+  'ofunato-forest-fire-2025':[39.06,141.76],'topic-suneka-2027':[39.12,141.80],'topic-sumita-voting-2026':[39.13,141.54],
+  'topic-kesen-minpaku-2026':[39.05,141.64],'sakari-gonen-matsuri':[39.08,141.72],'nagahama-shika-odori':[39.05,141.74],
+  'kakinaisawa-shika-odori':[39.16,141.52],'goyo-nenbutsu-kenmai':[39.22,141.50],'tamayama-gold-mine':[39.03,141.58],
+  'imaizumiyama-gold-mine':[39.15,141.78],'nojiri-gold-mine':[39.13,141.55],'kuriki-ironworks':[39.20,141.45],
+  'taneyamagahara':[39.24,141.42],'takata-matsubara':[39.00,141.66],'yonesaki-apple':[39.02,141.68],
+  'takata-no-yume':[38.99,141.60],'kamome-no-tamago':[39.09,141.70],'chile-tsunami-1960':[39.06,141.73]
+};
+const muniColor = (p) => (p.data.municipalities||[]).includes('住田町') && (p.data.municipalities||[]).length===1 ? '#2e7d32'
+  : (p.data.municipalities||[]).includes('陸前高田市') && (p.data.municipalities||[]).length===1 ? '#b26a00'
+  : (p.data.municipalities||[]).includes('大船渡市') && (p.data.municipalities||[]).length===1 ? '#1565c0' : '#6a4c93';
+const proj = ([lat,lon]) => [((lon-141.35)/(141.90-141.35)*920+40).toFixed(1), ((39.30-lat)/(39.30-38.92)*560+30).toFixed(1)];
+const mapPoints = pages.filter(p=>coords[p.data.slug]).map(p=>{
+  const [x,y]=proj(coords[p.data.slug]);
+  return `<a href="wiki/${p.data.slug}.html"><circle cx="${x}" cy="${y}" r="7" fill="${muniColor(p)}" stroke="#fff" stroke-width="2"><title>${escapeHtml(p.data.title)}</title></circle><text x="${Number(x)+10}" y="${Number(y)+4}" font-size="12" fill="#222">${escapeHtml(p.data.title)}</text></a>`;
+}).join('');
+const byMuni = {};
+for (const p of pages) for (const m of (p.data.municipalities||['未分類'])) (byMuni[m] ||= []).push(p);
+const byType = {};
+for (const p of pages) (byType[p.data.type||'未分類'] ||= []).push(p);
+const mapBody = `<section><h1>気仙LLM-WIKI マップ</h1>
+<p>登録ページ${pages.length}件と原資料${sources.length}件を俯瞰する模式図です。位置はおおよその目安で、点をクリックするとページへ移動します。</p>
+<p><span style="color:#1565c0">●</span> 大船渡市　<span style="color:#2e7d32">●</span> 住田町　<span style="color:#b26a00">●</span> 陸前高田市　<span style="color:#6a4c93">●</span> 複数市町・全域</p>
+<svg viewBox="0 0 1000 620" style="width:100%;height:auto;background:linear-gradient(90deg,#eef6ee 0 62%,#e3f2fd 62% 100%);border:1px solid #ccc;border-radius:12px" role="img" aria-label="気仙地域の模式地図">
+<text x="880" y="320" font-size="20" fill="#1565c0">太平洋</text>
+<text x="120" y="60" font-size="16" fill="#555">住田町・種山ヶ原方面</text>
+<text x="560" y="120" font-size="16" fill="#555">大船渡市・三陸町方面</text>
+<text x="480" y="560" font-size="16" fill="#555">陸前高田市・広田湾方面</text>
+${mapPoints}</svg>
+<h2>市町別</h2>
+${Object.entries(byMuni).map(([m,ps])=>`<div class="panel"><h3>${escapeHtml(m)}（${ps.length}件）</h3><p>${ps.map(p=>`<a href="wiki/${p.data.slug}.html">${escapeHtml(p.data.title)}</a>`).join(' ／ ')}</p></div>`).join('')}
+<h2>種別</h2>
+${Object.entries(byType).map(([t,ps])=>`<div class="panel"><h3>${escapeHtml(t)}（${ps.length}件）</h3><p>${ps.map(p=>`<a href="wiki/${p.data.slug}.html">${escapeHtml(p.data.title)}</a>`).join(' ／ ')}</p></div>`).join('')}
+</section>`;
+fs.writeFileSync(path.join(dist, 'map.html'), layout({ title: 'マップ', body: mapBody }));
 
 const sourcesBody = `<section><h1>原資料</h1><p>Wikiの主張を検証するための入口です。資料そのものの転載ではなく、書誌情報と要約を記録します。</p>
 <div class="grid">${sources.map((s) => `<a class="card" href="sources/${s.data.slug}.html"><span class="card-type">${escapeHtml(s.data.source_type || '')}</span><h3>${escapeHtml(s.data.title)}</h3><p>${escapeHtml(s.data.publisher || '')}</p><small>確認日 ${escapeHtml(s.data.accessed || '未記録')}</small></a>`).join('')}</div></section>`;
