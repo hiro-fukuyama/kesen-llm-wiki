@@ -21,7 +21,8 @@ function parseValue(raw) {
 }
 
 export function parseMarkdown(file) {
-  const text = fs.readFileSync(file, 'utf8');
+  // Windowsのgit（autocrlf）で取得するとCRLFになるため、LFに統一してから解析する
+  const text = fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
   const match = text.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
   if (!match) return { data: {}, body: text, file };
   const data = {};

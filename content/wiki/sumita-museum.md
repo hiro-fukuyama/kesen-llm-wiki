@@ -9,7 +9,7 @@ sources: [sumita-museum-exhibits, tohkaishimpo-20261217-sumita-museum-reopen, su
 updated: 2026-12-17
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Sumita_Town_Museum.jpg/960px-Sumita_Town_Museum.jpg
 image_caption: 住田町民俗資料館（2017年）
-image_credit: Ty19080914 / Wikimedia Commons
+image_credit: Ty19080914 / Wikimedia Commons / CC BY-SA 4.0
 summary: 旧上有住小学校校舎を再利用し、産金・産業・信仰・芸能などを展示する資料館。
 ---
 
