@@ -159,7 +159,7 @@ for (const source of sources) {
 }
 
 const sortedPages = [...pages].sort((a, b) => String(b.data.updated).localeCompare(String(a.data.updated)));
-const cards = sortedPages.map((p) => `<a class="card" href="wiki/${p.data.slug}.html" data-search="${escapeHtml(`${p.data.title} ${p.data.summary} ${(p.data.tags || []).join(' ')} ${(p.data.municipalities || []).join(' ')}`.toLowerCase())}">
+const cards = sortedPages.map((p) => `<a class="card" href="wiki/${p.data.slug}.html" data-search="${escapeHtml(`${p.data.title} ${p.data.summary} ${(p.data.tags || []).join(' ')} ${(p.data.municipalities || []).join(' ')} ${p.body.replace(/[#>*`\[\]()]/g, ' ')}`.toLowerCase())}">
   <span class="card-type">${escapeHtml(p.data.type || '')} / ${escapeHtml(p.data.status || '')}</span>
   <h3>${escapeHtml(p.data.title)}</h3>
   <p>${escapeHtml(p.data.summary || '')}</p>
