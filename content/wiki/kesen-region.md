@@ -35,6 +35,7 @@ summary: 大船渡市・住田町・陸前高田市の2市1町からなる、森
 - [[kesen-archaeology]]
 - [[kesen-language]]
 - [[kesen-notable-families]]
+- [[kesen-temples-shrines]]
 - [[ndl-kesen-bibliography]]
 
 ## 未確認・調査課題

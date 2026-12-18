@@ -33,7 +33,7 @@ summary: 大船渡市魚市場を核に定置網とサンマ棒受網が水揚�
 
 現在の課題は、黒潮大蛇行等による異常高水温と魚種変化、担い手不足、加工原魚の不足、2025年大規模林野火災による二重被災である。一方でサーモン試験養殖など新たな取り組みも始まっている。
 
-関連: [[kesen-aquaculture]] [[kesen-seafood-processing]] [[ofunato-port]] [[great-east-japan-earthquake-kesen]]
+関連: [[kesen-aquaculture]] [[kesen-seafood-processing]] [[ofunato-port]] [[great-east-japan-earthquake-kesen]] [[mizukami-sukesaburo]]
 
 広田湾漁協の販売事業総取扱高は平成21年度19億5,542万円から令和6年度14億7,140万円へ減少し、殻付カキの構成比が急上昇している。2025年大規模林野火災の水産業被害は20億9,754万8千円（2026年2月10日現在、大船渡市）。
 
