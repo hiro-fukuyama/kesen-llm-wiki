@@ -4,7 +4,7 @@ slug: sanriku-bmx-stadium
 type: place
 status: draft
 municipalities: [大船渡市]
-tags: [BMX, スポーツ, 三陸町, 廃校活用]
+tags: [技術, BMX, スポーツ, 三陸町, 廃校活用]
 sources: [txf-official, tohkaishimpo-bridge-claw]
 updated: 2026-12-17
 lat: 39.13

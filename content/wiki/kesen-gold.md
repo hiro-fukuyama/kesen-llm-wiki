@@ -4,7 +4,7 @@ slug: kesen-gold
 type: concept
 status: draft
 municipalities: [大船渡市, 住田町, 陸前高田市]
-tags: [歴史, 金山, 平泉]
+tags: [技術, 歴史, 金山, 平泉]
 sources: [experience-kesen-gold, sumita-museum-exhibits, japan-heritage-gold, ofunato-imaizumiyama-gold, sumita-gold-heritage]
 updated: 2026-12-17
 summary: 平安時代の砂金から近世・近代の金山まで、気仙の山と川が黄金文化と結びついた歴史。

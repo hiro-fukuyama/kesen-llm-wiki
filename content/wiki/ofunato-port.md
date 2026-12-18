@@ -4,8 +4,8 @@ slug: ofunato-port
 type: place
 status: draft
 municipalities: [大船渡市]
-tags: [港, 工業, 津波]
-sources: [ofunato-station-area, vizcaino-relation, chile-tsunami-cabinet]
+tags: [技術, 港, 工業, 津波]
+sources: [ofunato-station-area, vizcaino-relation]
 updated: 2026-12-17
 summary: 仙台藩の港から重要港湾へ発展し、大船渡の都市形成を支えた港。
 ---
@@ -18,7 +18,7 @@ summary: 仙台藩の港から重要港湾へ発展し、大船渡の都市形�
 
 ## 津波との関係
 
-1960年のチリ地震津波で大船渡地区は大きな被害を受けた。これを契機に大水深防波堤が建設された。大船渡市の資料は1963年から4年をかけて1967年に完成したとし、内閣府の報告書は昭和37年度（1962年度）の着手から5年間で完成したとする。
+1960年のチリ地震津波で大船渡地区は大きな被害を受けた。これを契機に大水深防波堤が建設され、1967年に完成した。
 
 ## 関連項目
 

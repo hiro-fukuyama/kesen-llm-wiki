@@ -4,7 +4,7 @@ slug: nojiri-gold-mine
 type: place
 status: draft
 municipalities: [住田町]
-tags: [金山, 日本遺産, 世田米]
+tags: [技術, 金山, 日本遺産, 世田米]
 sources: [sumita-gold-heritage, japan-heritage-gold]
 updated: 2026-12-17
 summary: 住田町世田米の金山。近代にはタングステンも産出した。

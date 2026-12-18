@@ -4,7 +4,7 @@ slug: kuriki-ironworks
 type: place
 status: draft
 municipalities: [住田町]
-tags: [産業遺産, 製鉄, 国指定史跡]
+tags: [技術, 産業遺産, 製鉄, 国指定史跡]
 sources: [kuriki-official]
 updated: 2026-12-17
 summary: 住田町の近代民営製鉄所跡。国指定史跡で、製鉄村の痕跡が約700mにわたる。

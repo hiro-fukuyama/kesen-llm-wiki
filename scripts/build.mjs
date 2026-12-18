@@ -86,6 +86,7 @@ function layout({ title, description, body, depth = 0 }) {
   <nav>
     <a href="${prefix}index.html#pages">ページ</a>
     <a href="${prefix}topics.html">現在の話題</a>
+    <a href="${prefix}categories.html">カテゴリー</a>
     <a href="${prefix}map.html">マップ</a>
     <a href="${prefix}graph.html">つながり</a>
     <a href="${prefix}sources.html">原資料</a>
@@ -265,6 +266,16 @@ pages.forEach((p,i)=>{
 });
 const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>気仙LLM-WIKI マップ</name>${Object.entries(kmlLayers).map(([n,items])=>`<Folder><name>${n}</name>${items.join('')}</Folder>`).join('')}</Document></kml>`;
 fs.writeFileSync(path.join(dist, 'kesen-llm-wiki-map.kml'), kml);
+
+
+const byTag = {};
+for (const p of pages) for (const t of (p.data.tags || [])) (byTag[t] ||= []).push(p);
+const catOrder = ['技術','歴史','文化','芸能','祭り','復興','災害','産業','地理'];
+const catNames = [...new Set([...catOrder.filter(c=>byTag[c]), ...Object.keys(byTag).sort()])];
+const categoriesBody = `<section><h1>カテゴリー</h1><p>タグごとにページを俯瞰できます。「技術」は気仙大工、製鉄、金山、港湾・防波堤、漁具、スポーツ施設など、地域の技と仕組みに関するページです。</p>
+${catNames.map(c=>`<div class="panel" id="${escapeHtml(c)}"><h2>${escapeHtml(c)}（${byTag[c].length}件）</h2><p>${byTag[c].map(p=>`<a href="wiki/${p.data.slug}.html">${escapeHtml(p.data.title)}</a>`).join(' ／ ')}</p></div>`).join('')}
+</section>`;
+fs.writeFileSync(path.join(dist, 'categories.html'), layout({ title: 'カテゴリー', body: categoriesBody }));
 
 const sourcesBody = `<section><h1>原資料</h1><p>Wikiの主張を検証するための入口です。資料そのものの転載ではなく、書誌情報と要約を記録します。</p>
 <div class="grid">${sources.map((s) => `<a class="card" href="sources/${s.data.slug}.html"><span class="card-type">${escapeHtml(s.data.source_type || '')}</span><h3>${escapeHtml(s.data.title)}</h3><p>${escapeHtml(s.data.publisher || '')}</p><small>確認日 ${escapeHtml(s.data.accessed || '未記録')}</small></a>`).join('')}</div></section>`;

@@ -4,7 +4,7 @@ slug: imaizumiyama-gold-mine
 type: place
 status: draft
 municipalities: [大船渡市]
-tags: [金山, 日本遺産, 越喜来]
+tags: [技術, 金山, 日本遺産, 越喜来]
 sources: [ofunato-imaizumiyama-gold, experience-kesen-gold]
 updated: 2026-12-17
 summary: 大船渡市三陸町越喜来の金山。2025年に日本遺産構成文化財へ追加された。

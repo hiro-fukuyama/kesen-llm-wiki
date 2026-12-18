@@ -4,7 +4,7 @@ slug: tamayama-gold-mine
 type: place
 status: draft
 municipalities: [陸前高田市]
-tags: [金山, 日本遺産, 竹駒]
+tags: [技術, 金山, 日本遺産, 竹駒]
 sources: [japan-heritage-gold, experience-kesen-gold]
 updated: 2026-12-17
 summary: 陸前高田市竹駒町の金山。近世気仙金山の中核で、天平伝承は証拠の質を分けて読む。
