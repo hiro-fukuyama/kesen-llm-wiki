@@ -31,7 +31,7 @@ summary: 大船渡魚市場を核に冷凍・缶詰加工が集積する。さ�
 
 大船渡駅近くの寿司店 [[daisushi]] は、市の「大船渡さかなグルメフェア」の提供店舗にも名を連ねた。
 
-関連: [[kesen-fisheries]] [[kesen-aquaculture]] [[kamome-no-tamago]] [[sakana-no-eki-ofunato]] [[daisushi]]
+関連: [[kesen-fisheries]] [[kesen-aquaculture]] [[kamome-no-tamago]] [[sakana-no-eki-ofunato]] [[daisushi]] [[mizuno-no-su]]
 
 ## 未確認・調査課題
 
