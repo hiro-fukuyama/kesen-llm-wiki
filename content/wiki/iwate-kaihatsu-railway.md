@@ -27,7 +27,7 @@ summary: 盛駅を起点に日頃市の石灰石鉱山と赤崎のセメント�
 
 2011年の震災では盛―赤崎間約2kmが被災し赤崎駅が全壊したが、同年11月7日に運転再開した。
 
-関連: [[taiheiyo-cement-ofunato]] [[ofunato-port]]
+関連: [[taiheiyo-cement-ofunato]] [[ofunato-port]] [[santetsu-matsuri]]
 
 ## 未確認・調査課題
 
