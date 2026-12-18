@@ -33,7 +33,7 @@ summary: 日頃市の石灰石鉱山から岩手開発鉄道で運び、赤崎�
 
 2011年3月11日、10mの津波で全設備の約7割が被災し操業停止（人的被害なし）。被害の軽微だった5号キルンで同年6月22日に災害廃棄物焼却を開始し、セメントキルンによる災害廃棄物焼却の初めての試みとなった。2014年3月までの約3年間で3市2町から災害廃棄物96.9万トンを受け入れ資源化し、岩手県内の災害廃棄物総量の約20％に相当した。復興資材の供給と廃棄物処理の両面で復興を支えた。
 
-関連: [[iwate-kaihatsu-railway]] [[ofunato-port]] [[great-east-japan-earthquake-kesen]] [[hikoroichi-folk-arts]]
+関連: [[iwate-kaihatsu-railway]] [[kesen-concrete]] [[ofunato-port]] [[great-east-japan-earthquake-kesen]] [[hikoroichi-folk-arts]]
 
 ## 未確認・調査課題
 
