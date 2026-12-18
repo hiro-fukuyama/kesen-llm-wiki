@@ -27,7 +27,9 @@ summary: 大船渡魚市場を核に冷凍・缶詰加工が集積する。さ�
 
 水産庁調査では生産能力が8割以上回復した業者は70％だが、売上回復は52％にとどまり、原材料不足・販路喪失・人材不足が理由に挙げられている。大船渡市では水産加工事業者数が震災前の40社前後から20社強に減少した。
 
-関連: [[kesen-fisheries]] [[kesen-aquaculture]] [[kamome-no-tamago]]
+2024年12月には市中心部に、大力水産が運営する体験型海鮮食べ歩き市場 [[sakana-no-eki-ofunato]] がオープンした。
+
+関連: [[kesen-fisheries]] [[kesen-aquaculture]] [[kamome-no-tamago]] [[sakana-no-eki-ofunato]]
 
 ## 未確認・調査課題
 
