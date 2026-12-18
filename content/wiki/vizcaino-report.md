@@ -1,7 +1,7 @@
 ---
 title: ビスカイノ航海報告書（1614年写本）
 slug: vizcaino-report
-type: topic
+type: event
 status: draft
 municipalities: [ofunato, rikuzentakata]
 tags: [history, tsunami, 1611]
