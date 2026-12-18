@@ -210,7 +210,7 @@ const graphBody = `<section><h1>ページのつながり</h1>
 <script>
 const G=${JSON.stringify(graph)};
 const cv=document.getElementById('graph'),ctx=cv.getContext('2d');
-let W,H,scale=1,ox=0,oy=0,selected=null,hover=null,dragNode=null,panning=null;
+let W,H,scale=1,ox=0,oy=0,selected=null,hover=null,dragNode=null,panning=null,alpha=1;
 const nodes=G.nodes.map((n,i)=>({...n,x:Math.cos(i*2.4)*(120+ (i%7)*40),y:Math.sin(i*2.4)*(120+(i%5)*40),vx:0,vy:0,deg:0}));
 const byId={};nodes.forEach(n=>byId[n.id]=n);
 const edges=G.edges.filter(e=>byId[e.from]&&byId[e.to]&&e.from!==e.to);
@@ -221,9 +221,9 @@ function color(n){const m=n.municipalities;if(m.length>1)return '#8e6cc8';if(m.i
 function resize(){const r=cv.getBoundingClientRect(),d=devicePixelRatio||1;W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0)}
 addEventListener('resize',resize);resize();
 function tick(){
- for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++){const a=nodes[i],b=nodes[j];let dx=a.x-b.x,dy=a.y-b.y,d2=dx*dx+dy*dy+1,d=Math.sqrt(d2),f=2600/d2;a.vx+=dx/d*f;a.vy+=dy/d*f;b.vx-=dx/d*f;b.vy-=dy/d*f}
+ for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++){const a=nodes[i],b=nodes[j];let dx=a.x-b.x,dy=a.y-b.y,d2=dx*dx+dy*dy+1,d=Math.sqrt(d2),f=1400/d2;a.vx+=dx/d*f;a.vy+=dy/d*f;b.vx-=dx/d*f;b.vy-=dy/d*f}
  edges.forEach(e=>{const a=byId[e.from],b=byId[e.to];let dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,f=(d-130)*0.008;a.vx+=dx/d*f*10;a.vy+=dy/d*f*10;b.vx-=dx/d*f*10;b.vy-=dy/d*f*10});
- nodes.forEach(n=>{if(n===dragNode)return;n.vx+=-n.x*0.0015;n.vy+=-n.y*0.0015;n.x+=n.vx;n.y+=n.vy;n.vx*=0.82;n.vy*=0.82});
+ nodes.forEach(n=>{if(n===dragNode)return;n.vx+=-n.x*0.0015;n.vy+=-n.y*0.0015;n.x+=n.vx*alpha;n.y+=n.vy*alpha;n.vx*=0.7;n.vy*=0.7});alpha*=0.985;if(alpha<0.02)alpha=0;
  draw();requestAnimationFrame(tick);
 }
 function draw(){
@@ -246,7 +246,7 @@ function select(n){selected=n?n.id:null;const d=document.getElementById('gdetail
  const rel=[...adj[n.id]].map(id=>byId[id]);
  d.innerHTML='<h2><a href="wiki/'+n.id+'.html">'+n.title+'</a></h2><p>'+(n.municipalities.join('・')||'')+' ／ '+(n.tags.join('、')||'')+'</p><p>つながっているページ（'+rel.length+'件）：'+rel.map(m=>'<a href="wiki/'+m.id+'.html">'+m.title+'</a>').join(' ／ ')+'</p>';
  document.getElementById('ginfo').textContent=n.title+'：接続 '+rel.length+'件';}
-cv.addEventListener('pointerdown',ev=>{const n=pick(ev);if(n){dragNode=n;select(n)}else panning={x:ev.clientX-ox,y:ev.clientY-oy};cv.setPointerCapture(ev.pointerId)});
+cv.addEventListener('pointerdown',ev=>{const n=pick(ev);if(n){dragNode=n;select(n);alpha=Math.max(alpha,0.3)}else panning={x:ev.clientX-ox,y:ev.clientY-oy};cv.setPointerCapture(ev.pointerId)});
 cv.addEventListener('pointermove',ev=>{if(dragNode){const r=cv.getBoundingClientRect();dragNode.x=(ev.clientX-r.left-W/2-ox)/scale;dragNode.y=(ev.clientY-r.top-H/2-oy)/scale;dragNode.vx=dragNode.vy=0}
  else if(panning){ox=ev.clientX-panning.x;oy=ev.clientY-panning.y}else hover=pick(ev)});
 cv.addEventListener('pointerup',()=>{dragNode=null;panning=null});
