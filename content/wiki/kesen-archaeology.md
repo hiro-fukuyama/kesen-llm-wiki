@@ -5,7 +5,7 @@ type: topic
 status: draft
 municipalities: [ofunato, rikuzentakata, sumita]
 tags: [歴史, 考古学, 遺跡]
-sources: []
+sources: [ndl-ofunato-history, ndl-rikuzentakata-history, ndl-sumita-history]
 updated: 2026-12-18
 summary: 沿岸の縄文貝塚と内陸の洞窟遺跡を柱とする気仙の考古学。国指定史跡の貝塚4件と国会図書館の書誌を含む。
 review_by: 2027-06-18

@@ -5,7 +5,7 @@ type: topic
 status: draft
 municipalities: [ofunato, rikuzentakata, sumita]
 tags: [歴史, 産業, 企業]
-sources: []
+sources: [saito-history, ndl-kesen-gunshi]
 updated: 2026-12-18
 summary: 気仙郡司の金氏などの古い豪族伝承と、橋爪・甘竹・齊藤・米谷など現在活躍する創業家の歴史。
 review_by: 2027-06-18

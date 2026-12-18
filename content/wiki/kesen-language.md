@@ -5,7 +5,7 @@ type: topic
 status: draft
 municipalities: [ofunato, rikuzentakata, sumita]
 tags: [言語, 文化]
-sources: []
+sources: [kesengo-yamaura, ndl-kesen-dialect, ndl-kesen-gunshi]
 updated: 2026-12-18
 summary: 東北方言・南奥羽方言の一変種。医師・山浦玄嗣が「ケセン語」と名付け、辞書・文法・正書法を整えた。
 review_by: 2027-06-18

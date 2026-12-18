@@ -5,7 +5,7 @@ type: event
 status: draft
 municipalities: [ofunato, rikuzentakata]
 tags: [history, tsunami, 1611]
-sources: []
+sources: [ebina-vizcaino-2014]
 updated: 2026-12-18
 summary: 1611年に三陸沿岸を測量したスペイン人セバスティアン・ビスカイノの報告書。盛の港をサン・アンドレスと名付け、越喜来で慶長奥州地震津波を目撃した記録を含む。
 ---

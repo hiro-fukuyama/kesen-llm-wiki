@@ -31,6 +31,11 @@ summary: 大船渡市・住田町・陸前高田市の2市1町からなる、森
 - [[topic-suneka-2027]]
 - [[topic-sumita-voting-2026]]
 - [[topic-kesen-minpaku-2026]]
+- [[kesen-geology]]
+- [[kesen-archaeology]]
+- [[kesen-language]]
+- [[kesen-notable-families]]
+- [[ndl-kesen-bibliography]]
 
 ## 未確認・調査課題
 
