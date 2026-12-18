@@ -23,6 +23,7 @@ summary: 仙台藩の港から重要港湾へ発展し、大船渡の都市形�
 ## 関連項目
 
 - [[ofunato-city]]
+- [[tohoku-kisen-koun]]
 - [[great-east-japan-earthquake-kesen]]
 
 ## 未確認・調査課題
