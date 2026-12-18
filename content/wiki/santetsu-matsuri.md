@@ -41,6 +41,7 @@ summary: 盛駅で開かれる三陸鉄道・JR東日本・岩手開発鉄道3�
 - [[iwate-kaihatsu-railway]]
 - [[ofunato-city]]
 - [[kamome-no-tamago]]
+- [[maruko]]
 
 ## 未確認・調査課題
 
