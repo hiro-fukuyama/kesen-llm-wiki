@@ -201,61 +201,11 @@ const graph = {
   edges: pages.flatMap((p) => extractWikiLinks(p.body).filter((l) => pageBySlug.has(l.slug)).map((l) => ({ from: p.data.slug, to: l.slug })))
 };
 fs.writeFileSync(path.join(dist, 'graph.json'), JSON.stringify(graph, null, 2));
-const graphBody = `<section><h1>ページのつながり</h1>
-<p>ノードをクリックすると、つながっているページが光ります。ドラッグで移動、ホイールで拡大縮小、ダブルクリックでページを開きます。色は自治体（青=大船渡市、緑=住田町、橙=陸前高田市、紫=複数）です。</p>
-<p><input id="gsearch" type="search" placeholder="ページ名で探す" style="padding:.5em;width:min(320px,90%)"> <button id="greset">全体表示に戻す</button> <span id="ginfo"></span></p>
-<canvas id="graph" style="width:100%;height:70vh;border:1px solid #ccc;border-radius:8px;touch-action:none;background:#fafafa"></canvas>
-<div id="gdetail" class="panel" style="margin-top:1em">ノードを選ぶと、ここに関連ページが表示されます。</div>
-</section>
-<script>
-const G=${JSON.stringify(graph)};
-const cv=document.getElementById('graph'),ctx=cv.getContext('2d');
-let W,H,scale=1,ox=0,oy=0,selected=null,hover=null,dragNode=null,panning=null,alpha=1;
-const nodes=G.nodes.map((n,i)=>({...n,x:Math.cos(i*2.4)*(120+ (i%7)*40),y:Math.sin(i*2.4)*(120+(i%5)*40),vx:0,vy:0,deg:0}));
-const byId={};nodes.forEach(n=>byId[n.id]=n);
-const edges=G.edges.filter(e=>byId[e.from]&&byId[e.to]&&e.from!==e.to);
-edges.forEach(e=>{byId[e.from].deg++;byId[e.to].deg++});
-const adj={};nodes.forEach(n=>adj[n.id]=new Set());
-edges.forEach(e=>{adj[e.from].add(e.to);adj[e.to].add(e.from)});
-function color(n){const m=n.municipalities;if(m.length>1)return '#8e6cc8';if(m.includes('大船渡市'))return '#2b6cb0';if(m.includes('住田町'))return '#2f855a';if(m.includes('陸前高田市'))return '#dd6b20';return '#718096'}
-function resize(){const r=cv.getBoundingClientRect(),d=devicePixelRatio||1;W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0)}
-addEventListener('resize',resize);resize();
-function tick(){
- for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++){const a=nodes[i],b=nodes[j];let dx=a.x-b.x,dy=a.y-b.y,d2=dx*dx+dy*dy+1,d=Math.sqrt(d2),f=1400/d2;a.vx+=dx/d*f;a.vy+=dy/d*f;b.vx-=dx/d*f;b.vy-=dy/d*f}
- edges.forEach(e=>{const a=byId[e.from],b=byId[e.to];let dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,f=(d-130)*0.008;a.vx+=dx/d*f*10;a.vy+=dy/d*f*10;b.vx-=dx/d*f*10;b.vy-=dy/d*f*10});
- nodes.forEach(n=>{if(n===dragNode)return;n.vx+=-n.x*0.0015;n.vy+=-n.y*0.0015;n.x+=n.vx*alpha;n.y+=n.vy*alpha;n.vx*=0.7;n.vy*=0.7});alpha*=0.985;if(alpha<0.02)alpha=0;
- draw();requestAnimationFrame(tick);
-}
-function draw(){
- ctx.clearRect(0,0,W,H);ctx.save();ctx.translate(W/2+ox,H/2+oy);ctx.scale(scale,scale);
- const nb=selected?adj[selected]:null;
- edges.forEach(e=>{const a=byId[e.from],b=byId[e.to];const hot=selected&&(e.from===selected||e.to===selected);
-  ctx.strokeStyle=hot?'#d53f8c':(selected?'rgba(0,0,0,0.05)':'rgba(0,0,0,0.18)');ctx.lineWidth=hot?2.2/scale:1/scale;
-  ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()});
- nodes.forEach(n=>{const r=5+Math.min(10,n.deg*1.2);const dim=selected&&n.id!==selected&&!nb.has(n.id);
-  ctx.globalAlpha=dim?0.25:1;ctx.fillStyle=color(n);ctx.beginPath();ctx.arc(n.x,n.y,r,0,7);ctx.fill();
-  if(n.id===selected||n===hover){ctx.strokeStyle='#d53f8c';ctx.lineWidth=2.5/scale;ctx.stroke()}
-  if(scale>0.55||n.id===selected||(nb&&nb.has(n.id))||n.deg>=6){ctx.fillStyle='#1a202c';ctx.font=(11/scale)+'px sans-serif';ctx.textAlign='center';ctx.fillText(n.title,n.x,n.y-r-3/scale)}
-  ctx.globalAlpha=1});
- ctx.restore();
-}
-function pick(ev){const r=cv.getBoundingClientRect(),mx=(ev.clientX-r.left-W/2-ox)/scale,my=(ev.clientY-r.top-H/2-oy)/scale;
- let best=null,bd=1e9;nodes.forEach(n=>{const d=Math.hypot(n.x-mx,n.y-my);if(d<bd){bd=d;best=n}});return bd<22/scale?best:null}
-function select(n){selected=n?n.id:null;const d=document.getElementById('gdetail');
- if(!n){d.textContent='ノードを選ぶと、ここに関連ページが表示されます。';return}
- const rel=[...adj[n.id]].map(id=>byId[id]);
- d.innerHTML='<h2><a href="wiki/'+n.id+'.html">'+n.title+'</a></h2><p>'+(n.municipalities.join('・')||'')+' ／ '+(n.tags.join('、')||'')+'</p><p>つながっているページ（'+rel.length+'件）：'+rel.map(m=>'<a href="wiki/'+m.id+'.html">'+m.title+'</a>').join(' ／ ')+'</p>';
- document.getElementById('ginfo').textContent=n.title+'：接続 '+rel.length+'件';}
-cv.addEventListener('pointerdown',ev=>{const n=pick(ev);if(n){dragNode=n;select(n);alpha=Math.max(alpha,0.3)}else panning={x:ev.clientX-ox,y:ev.clientY-oy};cv.setPointerCapture(ev.pointerId)});
-cv.addEventListener('pointermove',ev=>{if(dragNode){const r=cv.getBoundingClientRect();dragNode.x=(ev.clientX-r.left-W/2-ox)/scale;dragNode.y=(ev.clientY-r.top-H/2-oy)/scale;dragNode.vx=dragNode.vy=0}
- else if(panning){ox=ev.clientX-panning.x;oy=ev.clientY-panning.y}else hover=pick(ev)});
-cv.addEventListener('pointerup',()=>{dragNode=null;panning=null});
-cv.addEventListener('dblclick',ev=>{const n=pick(ev);if(n)location.href='wiki/'+n.id+'.html'});
-cv.addEventListener('wheel',ev=>{ev.preventDefault();scale=Math.min(3,Math.max(0.25,scale*(ev.deltaY<0?1.12:0.89)))},{passive:false});
-document.getElementById('greset').onclick=()=>{scale=1;ox=oy=0;select(null)};
-document.getElementById('gsearch').addEventListener('input',ev=>{const q=ev.target.value.trim();if(!q)return;const n=nodes.find(n=>n.title.includes(q));if(n){select(n);ox=-n.x*scale;oy=-n.y*scale}});
-tick();
-</script>`;
+const graphBody = `<section><h1>ページのつながり</h1><p>リンク関係を一覧で確認できます。孤立しているページは、次の編集で関連項目を増やす候補です。</p>
+${pages.map((p) => {
+  const out = extractWikiLinks(p.body);
+  return `<div class="panel"><h2><a href="wiki/${p.data.slug}.html">${escapeHtml(p.data.title)}</a></h2><p>${out.length ? out.map((l) => pageBySlug.has(l.slug) ? `<a href="wiki/${l.slug}.html">${escapeHtml(pageBySlug.get(l.slug).data.title)}</a>` : `<span class="missing">${escapeHtml(l.label)}（未作成）</span>`).join(' → ') : 'リンク先はまだありません。'}</p></div>`;
+}).join('')}</section>`;
 fs.writeFileSync(path.join(dist, 'graph.html'), layout({ title: 'ページのつながり', body: graphBody }));
 
 // Overview map: schematic geographic placement (approximate coordinates)
