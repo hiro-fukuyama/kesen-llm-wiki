@@ -36,4 +36,4 @@ summary: 町域の約9割を森林が占め、気仙川、産金、製鉄、気�
 
 ## 個別ページ
 
-- [[kakinaisawa-shika-odori]]、[[goyo-nenbutsu-kenmai]]、[[nojiri-gold-mine]]、[[kuriki-ironworks]]、[[taneyamagahara]]、[[sumita-foods-harami]]
+- [[kakinaisawa-shika-odori]]、[[goyo-nenbutsu-kenmai]]、[[nojiri-gold-mine]]、[[kuriki-ironworks]]、[[taneyamagahara]]、[[sumita-foods-harami]]、[[arice-pork]]
