@@ -36,6 +36,7 @@ summary: 大船渡市盛町木町にある手打ちそばの店。盛駅から�
 ## 関連項目
 
 - [[ofunato-city]]
+- [[sunria-shopping-center]]
 - [[sakari-tanabata]]
 - [[santetsu-matsuri]]
 
