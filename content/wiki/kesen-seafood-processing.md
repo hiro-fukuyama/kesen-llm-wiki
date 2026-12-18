@@ -29,7 +29,9 @@ summary: 大船渡魚市場を核に冷凍・缶詰加工が集積する。さ�
 
 2024年12月には市中心部に、大力水産が運営する体験型海鮮食べ歩き市場 [[sakana-no-eki-ofunato]] がオープンした。
 
-関連: [[kesen-fisheries]] [[kesen-aquaculture]] [[kamome-no-tamago]] [[sakana-no-eki-ofunato]]
+大船渡駅近くの寿司店 [[daisushi]] は、市の「大船渡さかなグルメフェア」の提供店舗にも名を連ねた。
+
+関連: [[kesen-fisheries]] [[kesen-aquaculture]] [[kamome-no-tamago]] [[sakana-no-eki-ofunato]] [[daisushi]]
 
 ## 未確認・調査課題
 
