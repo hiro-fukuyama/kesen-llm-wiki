@@ -5,8 +5,8 @@ type: concept
 status: draft
 municipalities: [大船渡市, 住田町, 陸前高田市]
 tags: [技術, 歴史, 金山, 平泉]
-sources: [experience-kesen-gold, sumita-museum-exhibits, japan-heritage-gold, ofunato-imaizumiyama-gold, sumita-gold-heritage]
-updated: 2026-12-17
+sources: [experience-kesen-gold, sumita-museum-exhibits, japan-heritage-gold, ofunato-imaizumiyama-gold, sumita-gold-heritage, tohkaishimpo-20261219-sumita-goshuin]
+updated: 2026-12-19
 summary: 平安時代の砂金から近世・近代の金山まで、気仙の山と川が黄金文化と結びついた歴史。
 ---
 
@@ -19,6 +19,10 @@ summary: 平安時代の砂金から近世・近代の金山まで、気仙の�
 ## 平泉との関係
 
 奥州藤原氏の黄金文化と気仙の金・木材の関係は、地域史の大きな論点である。ただし、輸送量や輸送経路を自治体資料だけで確定せず、考古学・歴史学の原典確認を進める。
+
+## 現在の話題
+
+- 日本遺産「みちのくＧＯＬＤ浪漫」の認定を記念し、住田町の滝観洞（上有住）と光勝寺（世田米）が相互周遊を図る合同企画として、2026年12月18日から2027年1月11日まで御朱印を発行している（出典: 東海新報2026年12月19日付）。
 
 ## 関連項目
 

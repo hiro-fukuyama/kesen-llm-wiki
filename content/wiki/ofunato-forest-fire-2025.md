@@ -5,8 +5,8 @@ type: event
 status: draft
 municipalities: [大船渡市]
 tags: [林野火災, 森林復旧, 防災]
-sources: [ofunato-forest-fire-2026, tohkaishimpo-20261217-fire-brigade-company, ofunato-fire-investigation, ofunato-forest-recovery-2026]
-updated: 2026-12-17
+sources: [ofunato-forest-fire-2026, tohkaishimpo-20261217-fire-brigade-company, ofunato-fire-investigation, ofunato-forest-recovery-2026, tohkaishimpo-20261218-ofunato-mori-mamori-planter, tohkaishimpo-20261219-damaged-wood-survey]
+updated: 2026-12-19
 summary: 2025年2月から4月にかけて大船渡市で発生した大規模林野火災と森林復旧の記録。
 ---
 
@@ -19,6 +19,9 @@ summary: 2025年2月から4月にかけて大船渡市で発生した大規模�
 ## 現在の論点
 
 森林災害復旧、被災危険木除去、住まい・なりわい再生、治山・砂防、火災警報のあり方が継続課題となっている。
+
+- 市民有志の「大船渡みんなの森守プロジェクト」は、ドングリから苗を育てる「まちなかプランター」5基をキャッセン大船渡内や綾里の綾姫ホールなどに設置し始めた（出典: 東海新報2026年12月18日付）。
+- 岩手県林業技術センターの被災木品質調査（火災から1年経過時点）の最終報告では、焼損木でも強度に大きな低下は見られない一方、焼損度が高いほど乾燥・虫害・変色など材質の劣化が進んでいるとされた（出典: 東海新報2026年12月19日付）。
 
 ## 関連項目
 

@@ -5,8 +5,8 @@ type: place
 status: draft
 municipalities: [大船渡市]
 tags: [地理, 港, 水産業]
-sources: [ofunato-sustainable-plan, ofunato-station-area]
-updated: 2026-12-17
+sources: [ofunato-sustainable-plan, ofunato-station-area, tohkaishimpo-20261218-ofunato-mayor-general-questions]
+updated: 2026-12-19
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Goisi10.jpg/960px-Goisi10.jpg
 image_caption: 碁石海岸・穴通磯
 image_credit: Junpei Satoh / Wikimedia Commons / CC BY-SA 3.0
@@ -30,6 +30,7 @@ summary: リアス海岸と大船渡湾を擁し、港・水産業・臨海工�
 - [[great-east-japan-earthquake-kesen]] からの復興後のまちづくり
 - [[ofunato-forest-fire-2025]] からの森林復旧
 - 水産業、港湾、観光、人口減少への対応
+- 2026年12月の市議会一般質問では、2期目に入った渕上清市長が「現場主義を庁内で徹底する」姿勢を強調した（出典: 東海新報2026年12月18日付）
 
 ## 関連項目
 
