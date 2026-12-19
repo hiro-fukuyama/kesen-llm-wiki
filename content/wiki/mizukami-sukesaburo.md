@@ -5,8 +5,8 @@ type: person
 status: draft
 municipalities: [ofunato]
 tags: [fisheries, history, yoshihama]
-sources: []
-updated: 2026-12-18
+sources: [ndl-mizukami-sukesaburo-den, ndl-tohoku-kaihatsu-jinbutsushi]
+updated: 2026-12-19
 summary: 大船渡市三陸町吉浜出身の水産事業家（1864-1922）。オットセイ王と呼ばれ、吉浜あわびの保護・ブランド化と「たがやす漁業」を推進した。
 ---
 

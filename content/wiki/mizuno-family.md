@@ -5,8 +5,8 @@ type: organization
 status: draft
 municipalities: [ofunato]
 tags: [history, merchant, sakari]
-sources: []
-updated: 2026-12-18
+sources: [ndl-ofunato-shi-hasedera]
+updated: 2026-12-19
 summary: 大船渡市盛町を拠点とした近世後期の商家「水野屋」。猪川観音長谷寺への絵馬奉納で知られる。
 ---
 

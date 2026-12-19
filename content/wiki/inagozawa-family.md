@@ -5,8 +5,8 @@ type: organization
 status: draft
 municipalities: [ofunato]
 tags: [history, folklore, merchant]
-sources: []
-updated: 2026-12-18
+sources: [ndl-kesen-inagozawa-choja-ko, ndl-inagozawa-komonjo-shusei]
+updated: 2026-12-19
 summary: 大船渡市猪川町久名畑の旧家。江戸時代に東北一の長者と呼ばれた豪商で、百観音と念仏剣舞の伝承を残した。
 ---
 
