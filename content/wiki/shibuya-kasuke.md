@@ -5,7 +5,7 @@ type: person
 status: draft
 municipalities: [ofunato]
 tags: [limestone, industry, history]
-sources: []
+sources: [ofunato-museum-exhibition]
 updated: 2026-12-18
 summary: 千葉県多古町出身の実業家（1849-1930）。1910年に大船渡・赤崎の弁天山で石灰石採掘を開始し、珊琥島を公園として寄贈した。
 ---

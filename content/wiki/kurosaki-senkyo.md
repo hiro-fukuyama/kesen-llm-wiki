@@ -5,7 +5,7 @@ type: place
 status: draft
 municipalities: [rikuzentakata]
 tags: [nature, coast, shrine]
-sources: []
+sources: [kurosaki-onsen-official]
 updated: 2026-12-18
 summary: 陸前高田市広田町黒崎、広田半島先端の景勝地。リアス海岸の絶壁、黒崎神社、天狗の投げ石、雄沼・雌沼で知られる。
 ---

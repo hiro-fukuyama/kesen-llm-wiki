@@ -5,7 +5,7 @@ type: topic
 status: draft
 municipalities: [ofunato, sumita, rikuzentakata]
 tags: [temple, shrine, history, kannon]
-sources: []
+sources: [choanji-official, fumonji-official]
 updated: 2026-12-18
 summary: 気仙三十三観音を中心に、大船渡・住田・陸前高田の主要寺社の創建と地域との関係を解説する。
 valid_until: 2027-12-18
