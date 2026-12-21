@@ -5,8 +5,8 @@ type: person
 status: draft
 municipalities: [陸前高田市, 大船渡市]
 tags: [野球, 陸前高田出身, 大船渡高校]
-sources: [wikipedia-sasaki-roki, nikkansports-mizuno-su-2020]
-updated: 2026-12-18
+sources: [wikipedia-sasaki-roki, nikkansports-mizuno-su-2020, tohkaishimpo-20261220-roki-series-exhibition]
+updated: 2026-12-20
 lat: 39.019
 lng: 141.629
 summary: 陸前高田市出身・大船渡市育ちのプロ野球投手。大船渡高校から千葉ロッテマリーンズ、ロサンゼルス・ドジャースへ進んだ。
@@ -37,6 +37,8 @@ summary: 陸前高田市出身・大船渡市育ちのプロ野球投手。大�
 陸前高田に生まれ大船渡で育ち、地元の大船渡高校からプロ入りした経歴は、気仙地域のスポーツを語るうえで欠かせない存在となっている。
 
 2020年には、関東に来て恋しくなった食べ物として大船渡市盛町の水野醤油店の「酢の素」（[[mizuno-no-su]]）を挙げ、地元のローカル調味料が全国的に知られるきっかけとなった。
+
+2026年11月21〜23日には、気仙両市で第1回学童野球大会「Roki Series（ローキシリーズ）」が32チームの出場で開催された。その関連グッズの特別展が大船渡市盛町のリアスホールで2027年1月29日まで開かれている（出典: 東海新報2026年12月20日付）。
 
 ## 関連項目
 
