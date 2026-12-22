@@ -43,4 +43,4 @@ summary: 気仙川河口と広田湾に面し、縄文以来の漁撈文化、�
 
 ## 個別ページ
 
-- [[tamayama-gold-mine]]、[[takata-matsubara]]、[[yonesaki-apple]]、[[takata-no-yume]]、[[chile-tsunami-1960]]、[[sasaki-roki]]
+- [[tamayama-gold-mine]]、[[takata-matsubara]]、[[yonesaki-apple]]、[[takata-no-yume]]、[[chile-tsunami-1960]]、[[sasaki-roki]]、[[yagisawa-shoten]]
