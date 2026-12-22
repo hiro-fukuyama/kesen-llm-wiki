@@ -5,7 +5,7 @@ type: place
 status: draft
 municipalities: [大船渡市, 住田町]
 tags: [自然, 観光, 山, 歴史]
-sources: [iwate-nature, tablo-aum-hihiirokane-2018, webmu-goyo-hihiirokane-2024, sakai-katsutoki-wikipedia-chronology, shinpi-no-nihon-reprint-bibliography]
+sources: [iwate-nature, tablo-aum-hihiirokane-2018, webmu-goyo-hihiirokane-2024, sakai-katsutoki-wikipedia-chronology, shinpi-no-nihon-reprint-bibliography, hihiirokane-wikipedia]
 updated: 2026-12-22
 summary: 標高1,341m／1,351mと表記が分かれる、北上山地で最も海に近い山。県立自然公園。酒井勝軍のヒヒイロカネ探しと、1985年の麻原彰晃の来訪でも知られる。
 ---
@@ -15,6 +15,10 @@ summary: 標高1,341m／1,351mと表記が分かれる、北上山地で最も�
 五葉山は大船渡市・住田町・釜石市にまたがる山で、最高点は1,351m（日の出岩）で、山頂手前の一等三角点は約1,341mである。国土地理院は1,351mとしている。北上山地で最も海に近い山とされ、県立自然公園に指定されている。シャクナゲ群落や高山植物、カモシカ・ニホンザル・ホンシュウジカの生息が知られる。
 
 藩政時代は伊達藩の「御用山」として保護されたとされる。登山コースは5つあり、赤坂コースは山頂まで約1時間45分〜2時間。山開きは例年4月29日。
+
+## ヒヒイロカネとは
+
+ヒヒイロカネ（緋緋色金・日緋色金）は、偽書とみられる『竹内文書』に登場する伝説の金属である。同文書の設定では、太古日本では鉄や銅のように普通に使われ、三種の神器や祭祀用の鈴・剣、神宮の屋根などに用いられたが、雄略天皇の時代に鏡を2枚作ったのを最後に精錬されなくなったとされる。金より軽く、合金ではダイヤモンドより硬く、永久に錆びず、熱伝導にも優れるという性質が語られるが、実在する金属としては確認されていない。酒井勝軍が「これこそがヒヒイロカネである」とした物質は、岩手県で産出する餅鉄、すなわち鉄含有率の高い磁鉄鉱であると指摘されている。
 
 ## 酒井勝軍とヒヒイロカネ
 
