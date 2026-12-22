@@ -46,4 +46,4 @@ summary: リアス海岸と大船渡湾を擁し、港・水産業・臨海工�
 
 ## 個別ページ
 
-- [[sakari-gonen-matsuri]]、[[nagahama-shika-odori]]、[[imaizumiyama-gold-mine]]、[[kamome-no-tamago]]、[[chile-tsunami-1960]]、[[sakana-no-eki-ofunato]]、[[ofunato-line]]、[[porco-rosso-ofunato]]
+- [[sakari-gonen-matsuri]]、[[nagahama-shika-odori]]、[[imaizumiyama-gold-mine]]、[[kamome-no-tamago]]、[[chile-tsunami-1960]]、[[sakana-no-eki-ofunato]]、[[ofunato-line]]、[[porco-rosso-ofunato]]、[[kasho-takase]]
