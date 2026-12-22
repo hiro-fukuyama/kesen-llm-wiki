@@ -5,8 +5,8 @@ type: concept
 status: draft
 municipalities: [大船渡市, 陸前高田市]
 tags: [技術, 鉄道, 交通, 復興]
-sources: [wikipedia-ofunato-line, wikipedia-ofunato-line-brt, jreast-ofunato-brt-2024]
-updated: 2026-12-18
+sources: [wikipedia-ofunato-line, wikipedia-ofunato-line-brt, jreast-ofunato-brt-2024, tohkaishimpo-20261222-pokemon-brt]
+updated: 2026-12-22
 lat: 39.03
 lng: 141.72
 summary: 一ノ関から気仙沼を経て盛まで結んだJR東日本の路線。震災後は気仙沼〜盛間が大船渡線BRTとなり、気仙の南北交通を担う。
@@ -33,6 +33,8 @@ summary: 一ノ関から気仙沼を経て盛まで結んだJR東日本の路線
 大船渡線BRTは43.7km、気仙沼駅〜盛駅間を結ぶ。陸前高田市内では陸前矢作・竹駒・陸前高田などの駅を経て[[kesen-river]]を渡り、大船渡市内では細浦・大船渡・下船渡などを経て盛駅に至る。盛駅では三陸鉄道や岩手開発鉄道と同じ駅を共有し、[[santetsu-matsuri]]のような3社合同イベントの舞台にもなっている。
 
 2024年3月16日には陸前矢作〜竹駒駅間のBRT専用道が延伸供用され、所要時間が1分短縮された（JR東日本公式発表）。JR東日本は気仙川橋りょう復旧工事の完了をもってBRT全区間開通とし、2024年3月に供用開始したと記している。ただし鹿折唐桑〜長部〜陸前高田間など、一般道を走行する区間も残る（出典: Wikipedia「気仙沼線・大船渡線BRT」）。
+
+2026年12月21日からは、大船渡線と気仙沼線のBRTでポケモンをあしらったラッピング車両の運行が始まった。沿線地域の魅力発信を応援する取り組みとされる（出典: 東海新報2026年12月22日付）。運行期間・本数はJR東日本の公式発表で要確認。
 
 ## 現在の鉄道区間
 

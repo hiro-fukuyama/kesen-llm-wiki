@@ -5,8 +5,8 @@ type: place
 status: draft
 municipalities: [陸前高田市]
 tags: [地理, 復興, 広田湾]
-sources: [rikuzentakata-sdgs-plan, rikuzentakata-river-plan, tohkaishimpo-20261218-turkey-cultural-heritage, tohkaishimpo-20261219-ecab-welfare-taxi]
-updated: 2026-12-19
+sources: [rikuzentakata-sdgs-plan, rikuzentakata-river-plan, tohkaishimpo-20261218-turkey-cultural-heritage, tohkaishimpo-20261219-ecab-welfare-taxi, tohkaishimpo-20261222-takata-electronic-voting]
+updated: 2026-12-22
 summary: 気仙川河口と広田湾に面し、縄文以来の漁撈文化、今泉の政治経済、震災復興が重なるまち。
 ---
 
@@ -27,6 +27,7 @@ summary: 気仙川河口と広田湾に面し、縄文以来の漁撈文化、�
 
 - 2026年12月15・16日、トルコ共和国文化観光省の関係者ら7人が市内を視察し、東日本大震災津波伝承館や旧吉田家住宅主屋、市立博物館などで文化財の復旧・防災を学んだ（出典: 東海新報2026年12月18日付）。
 - 高田町中田地内で、看護師が運転・同乗し通院同行や受診サポートも行う「福祉タクシーＥＣＡＢ イーキャブ岩手」が開業した。県沿岸部では初のサービスとされる（出典: 東海新報2026年12月19日付。開業日は未確認）。
+- タブレットを使う電子投票の体験会が2026年12月21日に今泉・長部地区を皮切りに始まり、市内11地区で順次開かれる。2027年1月31日告示・2月7日投開票の市長選・市議補選からの電子投票導入に向けた周知とみられる（出典: 東海新報2026年12月22日付、記事冒頭のみ確認。導入の正式決定は市の公式発表で要確認）。
 
 ## 関連項目
 
