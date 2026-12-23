@@ -5,8 +5,8 @@ type: event
 status: draft
 municipalities: [大船渡市, 住田町, 陸前高田市]
 tags: [震災, 復興, 防災]
-sources: [ofunato-sustainable-plan, rikuzentakata-sdgs-plan, sumita-forest-plan, iwate-reconstruction-2026, tohkaishimpo-20261220-kamazawa-photobook, tohkaishimpo-20261220-tsunami-museum-exhibition]
-updated: 2026-12-21
+sources: [ofunato-sustainable-plan, rikuzentakata-sdgs-plan, sumita-forest-plan, iwate-reconstruction-2026, tohkaishimpo-20261220-kamazawa-photobook, tohkaishimpo-20261220-tsunami-museum-exhibition, great-east-japan-earthquake-kesen-kumagaku, great-east-japan-earthquake-kesen-future-city-plan, great-east-japan-earthquake-kesen-rikuzentakata-senryaku, folk-performing-arts-iwate-omonatorikumi]
+updated: 2026-12-23
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Rikuzentakata_City%2C_Giant_conveyor_belt_system.jpg/960px-Rikuzentakata_City%2C_Giant_conveyor_belt_system.jpg
 image_caption: 陸前高田市の復興かさ上げ工事の巨大ベルトコンベア（2014年）
 image_credit: Yoshio Kohara / Wikimedia Commons / CC BY 3.0
@@ -31,14 +31,22 @@ summary: 2011年の震災が気仙の都市、産業、文化、暮らしに与�
 
 陸前高田市の東日本大震災津波伝承館では、「女性と子ども」の視点から震災を伝える企画展示が始まったと報じられた（出典: 東海新報2026年12月20日付）。展示の正式名称・開催期間は未確認である。
 
+## 産業・文化団体の回復（確認できる例）
+
+気仙2市1町を統一基準で示す産業回復率・事業所再開率・文化団体存続率の公式統計は確認できていない。個別の例では、陸前高田市は事業所数が2010年1,225から2012年617へ49.6%減少し、2014年も2010年比39.0%減、従業者数は2014年に16.4%減だった。陸前高田商工会会員では2014年10月1日時点で被災604人のうち廃業228人（37.7%）、再開の目途なし21人（3.5%）とされる。文化団体については、岩手沿岸の被災郷土芸能団体74団体が調査対象となり、県支援で活動を再開した団体数は時期により集計が異なる。定義と時点をそろえた再集計が必要である。
+
+## 人口減少
+
+気仙地域は2010年国勢調査時点で65歳以上が32.9%を占め、震災後の2012年2月1日時点で震災前比約4,700人減少したとされる。陸前高田市の人口は2010年24,214人から2011年21,246人（-2,968人）、2025年16,870人へ減り、高齢化率は2020年に40%を超えた。ただし、震災要因（死亡・転出）と少子高齢化・自然減を分離した推計は確認できておらず、単純な前後差を震災要因と断定することはできない。分離には反実仮想的な推計が必要である。
+
 ## 扱いの注意
 
 被害数値は集計時点と定義を明記する。被害者・遺族の個人情報や体験は、同意と文脈なしに扱わない。
 
 ## 未確認・調査課題
 
-- 気仙2市1町だけを対象にした産業回復率、事業所再開率、文化団体存続率の最新公式統計。
-- 人口減少のうち震災要因と震災前からの少子高齢化を分離した公式推計。
+- 気仙2市1町を統一基準（定義・時点）で示す産業回復率、事業所再開率、文化団体存続率の公式統計（個別例は本文に記載。定義・時点をそろえた再集計が必要）。
+- 人口減少のうち震災要因（死亡・転出）と震災前からの少子高齢化・自然減を分離した推計（反実仮想推計が必要）。
 
 ## 前史として読む
 

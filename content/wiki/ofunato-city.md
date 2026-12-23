@@ -5,7 +5,7 @@ type: place
 status: draft
 municipalities: [大船渡市]
 tags: [地理, 港, 水産業]
-sources: [ofunato-sustainable-plan, ofunato-station-area, tohkaishimpo-20261218-ofunato-mayor-general-questions, tohkaishimpo-20261222-ofunato-city-hall-hours, tohkaishimpo-20261223-ofunato-district-center]
+sources: [ofunato-sustainable-plan, ofunato-station-area, tohkaishimpo-20261218-ofunato-mayor-general-questions, tohkaishimpo-20261222-ofunato-city-hall-hours, tohkaishimpo-20261223-ofunato-district-center, ofunato-city-remowanlab-history, ofunato-city-local-historia, ofunato-city-nenpyo-pdf]
 updated: 2026-12-23
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Goisi10.jpg/960px-Goisi10.jpg
 image_caption: 碁石海岸・穴通磯
@@ -22,7 +22,8 @@ summary: リアス海岸と大船渡湾を擁し、港・水産業・臨海工�
 ## 歴史の節目
 
 - 1879年に盛町へ気仙郡役所が置かれ、行政・経済・文化の中心地としての役割を担った。
-- 1952年に2町5村が合併して市制を施行し、2001年に三陸町と合併した。
+- 現在の10地区は、1889年町村制の旧10町村（盛町・大船渡村・末崎村・赤崎村・猪川村・立根村・日頃市村・綾里村・越喜来村・吉浜村）に対応する。
+- 1952年に2町5村が合併して市制を施行し、1956年に綾里・越喜来・吉浜が三陸村となり、2001年に三陸町を編入した。地区別の手がかりとしては、江戸時代の村配置（盛川流域の猪川・立根・日頃市、湾岸の大船渡・末崎・赤崎、外海の綾里・越喜来・吉浜）、1705年の塩煮人数（大船渡・赤崎・綾里）、貝塚分布（末崎・赤崎・猪川・越喜来・綾里・吉浜・日頃市）等が通史的な整理で示されている。基礎資料は大船渡市史全5巻6冊（1982年完成）とNDLデジタルコレクション、市公式の年表「大船渡市の歩み」である。
 - [[ofunato-port]] は江戸時代から仙台藩の港として機能し、近代以降は重要港湾として臨海工業と結びついた。
 
 ## 現在の論点
@@ -44,7 +45,7 @@ summary: リアス海岸と大船渡湾を擁し、港・水産業・臨海工�
 
 ## 未確認・調査課題
 
-- 地区ごとの歴史（盛、大船渡、末崎、赤崎、猪川、立根、日頃市、綾里、越喜来、吉浜）を分けて育てる。
+- 地区ごとの歴史（盛、大船渡、末崎、赤崎、猪川、立根、日頃市、綾里、越喜来、吉浜）を分けて育てる。各地区単独の概要ページへそのまま転用できる公式地区紹介の所在は未確認で、地区ごとの執筆には大船渡市史・公民館資料の確認が要る。
 
 ## 個別ページ
 

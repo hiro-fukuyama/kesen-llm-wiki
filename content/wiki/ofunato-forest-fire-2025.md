@@ -5,7 +5,7 @@ type: event
 status: draft
 municipalities: [大船渡市]
 tags: [林野火災, 森林復旧, 防災]
-sources: [ofunato-forest-fire-2026, tohkaishimpo-20261217-fire-brigade-company, ofunato-fire-investigation, ofunato-forest-recovery-2026, tohkaishimpo-20261218-ofunato-mori-mamori-planter, tohkaishimpo-20261219-damaged-wood-survey, tohkaishimpo-20261223-kesen-year-review-recovery]
+sources: [ofunato-forest-fire-2026, tohkaishimpo-20261217-fire-brigade-company, ofunato-fire-investigation, ofunato-forest-recovery-2026, tohkaishimpo-20261218-ofunato-mori-mamori-planter, tohkaishimpo-20261219-damaged-wood-survey, tohkaishimpo-20261223-kesen-year-review-recovery, ofunato-forest-fire-2025-asahi-plan, ofunato-forest-fire-2025-mainichi-plan, ofunato-forest-fire-2025-pref-gikai, ofunato-forest-fire-2025-asahi-extension, ofunato-forest-fire-2025-fnn-owner-survey]
 updated: 2026-12-23
 summary: 2025年2月から4月にかけて大船渡市で発生した大規模林野火災と森林復旧の記録。
 ---
@@ -20,6 +20,12 @@ summary: 2025年2月から4月にかけて大船渡市で発生した大規模�
 
 森林災害復旧、被災危険木除去、住まい・なりわい再生、治山・砂防、火災警報のあり方が継続課題となっている。
 
+森林再生計画は再生エリアを「再生・防災対策ゾーン」2,346.9ha、「育成ゾーン」987.5ha、「ふれあいゾーン」35.7haに区分し、計画期間は2029年度まで、総事業費117億6千万円、伐採・搬出1,248.7ha、造林1,279.2haと報じられている。国の森林災害復旧事業の対象は人工林（約1,250haを選定）で、天然林の具体的な再生方法（自然再生に委ねるか植栽するか）は報道では確認できていない。
+
+事業の進み具合は所有者の同意に左右される。所有者が復旧を望む私有林は当初の783ha（46％）から2026年の再調査で1,047ha（61％）に増えた。所有者不明森林については、岩手県議会で県が「市が行った意向調査によりますと、所有者不明森林の割合は1割に満たない」と答弁し、境界確認は所有者の同意・協定が前提とされる。所有者不明地番への特例活用も議論されているが、具体的な手続・適用件数は未確認である。
+
+国の事業期間は2028年度までとされるが、「このペースでは28年度までの事業完了は厳しく、国に延長を求めてゆく」と報じられており、2028年度までの計画量到達を確約する公式資料は確認できていない。
+
 - 市民有志の「大船渡みんなの森守プロジェクト」は、ドングリから苗を育てる「まちなかプランター」5基をキャッセン大船渡内や綾里の綾姫ホールなどに設置し始めた（出典: 東海新報2026年12月18日付）。
 - 岩手県林業技術センターの被災木品質調査（火災から1年経過時点）の最終報告では、焼損木でも強度に大きな低下は見られない一方、焼損度が高いほど乾燥・虫害・変色など材質の劣化が進んでいるとされた（出典: 東海新報2026年12月19日付）。
 
@@ -32,5 +38,4 @@ summary: 2025年2月から4月にかけて大船渡市で発生した大規模�
 
 ## 未確認・調査課題
 
-- 天然林など事業対象外区域の再生方法、所有者不明・未回答地番の扱い。
-- 2028年度までに計画量へどこまで到達するかは今後の公式資料で更新する。
+- 天然林など事業対象外区域の具体的な再生方法（自然再生か植栽か）、所有者不明・未回答地番への特例活用の具体的手続と適用件数。
