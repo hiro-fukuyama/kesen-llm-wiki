@@ -5,8 +5,8 @@ type: event
 status: draft
 municipalities: [大船渡市]
 tags: [林野火災, 森林復旧, 防災]
-sources: [ofunato-forest-fire-2026, tohkaishimpo-20261217-fire-brigade-company, ofunato-fire-investigation, ofunato-forest-recovery-2026, tohkaishimpo-20261218-ofunato-mori-mamori-planter, tohkaishimpo-20261219-damaged-wood-survey]
-updated: 2026-12-19
+sources: [ofunato-forest-fire-2026, tohkaishimpo-20261217-fire-brigade-company, ofunato-fire-investigation, ofunato-forest-recovery-2026, tohkaishimpo-20261218-ofunato-mori-mamori-planter, tohkaishimpo-20261219-damaged-wood-survey, tohkaishimpo-20261223-kesen-year-review-recovery]
+updated: 2026-12-23
 summary: 2025年2月から4月にかけて大船渡市で発生した大規模林野火災と森林復旧の記録。
 ---
 
@@ -22,6 +22,8 @@ summary: 2025年2月から4月にかけて大船渡市で発生した大規模�
 
 - 市民有志の「大船渡みんなの森守プロジェクト」は、ドングリから苗を育てる「まちなかプランター」5基をキャッセン大船渡内や綾里の綾姫ホールなどに設置し始めた（出典: 東海新報2026年12月18日付）。
 - 岩手県林業技術センターの被災木品質調査（火災から1年経過時点）の最終報告では、焼損木でも強度に大きな低下は見られない一方、焼損度が高いほど乾燥・虫害・変色など材質の劣化が進んでいるとされた（出典: 東海新報2026年12月19日付）。
+
+- 2026年11月20日時点で仮設住宅入居は43世帯で、建設資材不足等による工期延長から延長利用申請も出ている。森林災害復旧事業は私有林でも着手し、本年度の被災木伐採などの発注計画は223ヘクタールと報じられた（出典: 東海新報2026年12月23日付、ログインなしで読める範囲）。
 
 ## 関連項目
 
