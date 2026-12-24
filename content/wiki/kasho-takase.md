@@ -5,8 +5,8 @@ type: organization
 status: draft
 municipalities: [大船渡市]
 tags: [食文化, 企業・創業史, 復興]
-sources: [campfire-kasho-takase, ur-kasho-takase, kasho-takase-ofunato-trip, kasho-takase-ofunato-komuginooka, kasho-takase-tabelog, kasho-takase-ekiten, kasho-takase-baseconnect, kasho-takase-kyassen-shop-guide-2026]
-updated: 2026-12-23
+sources: [campfire-kasho-takase, ur-kasho-takase, kasho-takase-ofunato-trip, kasho-takase-ofunato-komuginooka, kasho-takase-tabelog, kasho-takase-ekiten, kasho-takase-baseconnect, kasho-takase-kyassen-shop-guide-2026, tohkaishimpo-20261224-christmas-cake-takase]
+updated: 2026-12-24
 lat: 39.030
 lng: 141.711
 summary: 1933年創業の大船渡の老舗菓子店。津波で被災し、仮設店舗を経てキャッセン大船渡で再建した。「甘ほたて」で知られる。
@@ -22,6 +22,10 @@ summary: 1933年創業の大船渡の老舗菓子店。津波で被災し、仮�
 ## 名物
 
 自慢は、まんじゅう「おひとつ」と、ホタテ貝の形をした最中に粒あんと貝柱を模した求肥を入れた「甘ほたて（甘ホタテ）」である。「甘ほたて」は2代目（和菓子職人）が1970年に考案したとされる。引き出物や手土産として地域の人に愛されてきたと紹介されている。大船渡を訪れた紀子様が「甘ほたて」を気に入られたと、店主が語ったという紹介もある。
+
+## 季節の商品
+
+2026年のクリスマスシーズンには、11月後半からクリスマスケーキの予約を受け付け、12月23日から製造が本格化したと報じられた。定番のショートケーキなど複数の商品が並んだという（出典: 東海新報2026年12月24日付）。
 
 ## 営業時間・定休日
 

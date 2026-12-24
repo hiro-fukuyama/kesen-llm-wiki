@@ -5,8 +5,8 @@ type: place
 status: draft
 municipalities: [大船渡市]
 tags: [地理, 港, 水産業]
-sources: [ofunato-sustainable-plan, ofunato-station-area, tohkaishimpo-20261218-ofunato-mayor-general-questions, tohkaishimpo-20261222-ofunato-city-hall-hours, tohkaishimpo-20261223-ofunato-district-center, ofunato-city-remowanlab-history, ofunato-city-local-historia, ofunato-city-nenpyo-pdf]
-updated: 2026-12-23
+sources: [ofunato-sustainable-plan, ofunato-station-area, tohkaishimpo-20261218-ofunato-mayor-general-questions, tohkaishimpo-20261222-ofunato-city-hall-hours, tohkaishimpo-20261223-ofunato-district-center, tohkaishimpo-20261224-kesen-year-review-election, ofunato-city-remowanlab-history, ofunato-city-local-historia, ofunato-city-nenpyo-pdf]
+updated: 2026-12-24
 image: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Goisi10.jpg/960px-Goisi10.jpg
 image_caption: 碁石海岸・穴通磯
 image_credit: Junpei Satoh / Wikimedia Commons / CC BY-SA 3.0
@@ -35,6 +35,7 @@ summary: リアス海岸と大船渡湾を擁し、港・水産業・臨海工�
 - 市役所の開庁時間は、試行を踏まえ2027年1月から午前9時〜午後4時に短縮して本格実施される。従来は午前8時30分〜午後5時15分で、利便性確保の代替策も周知される（出典: 東海新報2026年12月22日付）
 
 - 市内11地区の公民館を地区センターへ移行する条例が2026年12月22日の市議会で可決され、2027年4月1日に施行される。丁寧な説明を求める付帯決議も可決された（出典: 東海新報2026年12月23日付）。
+- 2026年11月15日告示の大船渡市長選は現職の渕上清氏以外に立候補がなく、46年ぶりの無投票で再選が決まった。人口減少対策と大規模林野火災からの復興が2期目の課題とされる（出典: 東海新報2026年12月24日付）。
 
 ## 関連項目
 
