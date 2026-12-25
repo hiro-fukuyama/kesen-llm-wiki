@@ -5,8 +5,8 @@ type: place
 status: draft
 municipalities: [陸前高田市]
 tags: [地理, 復興, 広田湾]
-sources: [rikuzentakata-city-profile-history, wikipedia-rikuzentakata-city-takata-machi, wikipedia-rikuzentakata-city-hirota-machi, wikipedia-rikuzentakata-city-yonesaki-mura, wikipedia-rikuzentakata-city-kesen-machi, remowanlab-rikuzentakata-city-history, kotobank-rikuzentakata-city-history, rikuzentakata-sdgs-plan, rikuzentakata-river-plan, tohkaishimpo-20261218-turkey-cultural-heritage, tohkaishimpo-20261219-ecab-welfare-taxi, tohkaishimpo-20261222-takata-electronic-voting, tohkaishimpo-20261223-kesen-year-review-recovery]
-updated: 2026-12-23
+sources: [rikuzentakata-city-profile-history, wikipedia-rikuzentakata-city-takata-machi, wikipedia-rikuzentakata-city-hirota-machi, wikipedia-rikuzentakata-city-yonesaki-mura, wikipedia-rikuzentakata-city-kesen-machi, remowanlab-rikuzentakata-city-history, kotobank-rikuzentakata-city-history, rikuzentakata-sdgs-plan, rikuzentakata-river-plan, tohkaishimpo-20261218-turkey-cultural-heritage, tohkaishimpo-20261219-ecab-welfare-taxi, tohkaishimpo-20261222-takata-electronic-voting, tohkaishimpo-20261223-kesen-year-review-recovery, tohkaishimpo-20261225-elementary-school-closing-ceremony]
+updated: 2026-12-25
 summary: 気仙川河口と広田湾に面し、縄文以来の漁撈文化、今泉の政治経済、震災復興が重なるまち。
 ---
 
@@ -30,6 +30,7 @@ summary: 気仙川河口と広田湾に面し、縄文以来の漁撈文化、�
 - タブレットを使う電子投票の体験会が2026年12月21日に今泉・長部地区を皮切りに始まり、市内11地区で順次開かれる。2027年1月31日告示・2月7日投開票の市長選・市議補選からの電子投票導入に向けた周知とみられる（出典: 東海新報2026年12月22日付、記事冒頭のみ確認。導入の正式決定は市の公式発表で要確認）。
 
 - 2026年11月7日に「東日本大震災15年復興祈念感謝式」が開かれ国内外130団体に感謝状が贈られ、同日に市制施行70周年記念式典も開催された（出典: 東海新報2026年12月23日付）。
+- 大船渡市・陸前高田市の小学校10校では2026年12月24日に2学期の終業式が行われ、児童たちは冬休みに入った（出典: 東海新報2026年12月25日付）。
 
 ## 関連項目
 

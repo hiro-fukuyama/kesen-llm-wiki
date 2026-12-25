@@ -5,8 +5,8 @@ type: place
 status: draft
 municipalities: [住田町]
 tags: [地理, 森林, 林業]
-sources: [sumita-about, sumita-forest-plan, sumita-town-weblio, sumita-town-kotobank, sumita-town-kanko-pamphlet, tohkaishimpo-20261224-sumita-highschool-chiiki-sozogaku]
-updated: 2026-12-24
+sources: [sumita-about, sumita-forest-plan, sumita-town-weblio, sumita-town-kotobank, sumita-town-kanko-pamphlet, tohkaishimpo-20261224-sumita-highschool-chiiki-sozogaku, tohkaishimpo-20261225-icowell-sumita-10000]
+updated: 2026-12-25
 summary: 町域の約9割を森林が占め、気仙川、産金、製鉄、気仙大工、林業が重なる山のまち。
 ---
 
@@ -29,6 +29,8 @@ summary: 町域の約9割を森林が占め、気仙川、産金、製鉄、気�
 ## 現在の話題
 
 岩手県立住田高校では「地域創造学」の探究学習が行われ、2026年12月23日には1・2年生30人が成果を発表した。アーチェリーを通じた学校・地域の活性化や、ウメ・町産木材など地域資源を生かした商品開発案が紹介された（出典: 東海新報2026年12月24日付）。
+
+世田米の仕事と学び複合施設「イコウェルすみた」は、2023年の開所から3年7カ月で累積来場者数1万人を達成した。当初の「5年で1万人」の目標を1年4カ月前倒しで達成し、2026年12月23日に記念式典が開かれた（出典: 東海新報2026年12月25日付）。施設の正式な機能・開所日は町・施設公式情報での確認が残る。
 
 ## 関連項目
 
